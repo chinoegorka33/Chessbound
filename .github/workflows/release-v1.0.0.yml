@@ -1,0 +1,78 @@
+name: Publish Chessbound 1.0.0
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/release-v1.0.0.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'chinoegorka33/Chessbound' && github.event.before == '0d9240c20cdcc68da2c47fbc8c64aa4a1b8bf93e'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      TARGET: 0d9240c20cdcc68da2c47fbc8c64aa4a1b8bf93e
+      ZIP: Chessbound-1.0.0-Windows-x64.zip
+    steps:
+      - name: Package the verified Windows files only
+        run: |
+          set -euo pipefail
+          git init -q
+          git fetch --depth=1 https://github.com/chinoegorka33/Chessbound.git "$TARGET"
+          test "$(git rev-parse "$TARGET:Chessbound")" = fc39f60dece50edc1a8739989bf2823d5cba94d7
+          git archive --format=zip -o "$ZIP" "$TARGET" Chessbound
+          unzip -tq "$ZIP"
+          test "$(unzip -Z1 "$ZIP" | grep -vc '/$')" = 39
+          if unzip -Z1 "$ZIP" | grep -iE '(^|/)Saves(/|$)'; then exit 1; fi
+          cat > RELEASE.md <<'END_NOTES'
+          ![Chessbound](https://raw.githubusercontent.com/chinoegorka33/Chessbound/0d9240c20cdcc68da2c47fbc8c64aa4a1b8bf93e/docs/img/chessbound.png)
+          
+          **[Скачать Chessbound для Windows 10/11 x64 · ZIP, 69 МиБ](https://github.com/chinoegorka33/Chessbound/releases/download/v1.0.0/Chessbound-1.0.0-Windows-x64.zip)** · [Гайд игрока](https://github.com/chinoegorka33/Chessbound/blob/v1.0.0/docs/guide.md)
+          
+          Распакуй архив целиком и запусти `Chessbound/Chessbound.exe`. Устанавливать .NET отдельно не нужно. Если уже играл, перенеси папку `Saves` целиком к новому EXE.
+          
+          ## ♟ Первый забег
+          
+          Выбери **Рогалик → Базовый → Паж**. Рулетка выдаст королю четырёх бойцов. Поставь мат за отведённое число ходов. В обычном забеге три жизни. Одна уходит за поражение или два пата подряд.
+          
+          - **Бои 3 и 7** дают выбор пути. Королевский тракт добавляет два хода. В Школе тактики лимит на три хода меньше, зато за победу получишь книгу. Во Вражеской крепости за победу дают книгу и ещё 10 монет.
+          - **Перед боем 5** Совет короны позволяет нанять бойцов, изменить их ранг и закрепить расстановку. Следи за весом отряда.
+          - **Каждый десятый бой** встречает один из 12 боссов. Например, у Хранителя часов каждый четвёртый ход стоит двух. Победи с запасом пяти ходов, чтобы усилить трофей и получить 150 очков.
+          
+          ![Бой на доске 13×10](https://raw.githubusercontent.com/chinoegorka33/Chessbound/0d9240c20cdcc68da2c47fbc8c64aa4a1b8bf93e/docs/img/battle.png)
+          
+          ## ♞ Как усилить отряд
+          
+          | Механика | Что попробовать |
+          | --- | --- |
+          | Лавка | Арканы усиливают ближайший бой, гамбиты награждают за условия, кубики можно приберечь. Вход поначалу стоит 10 монет. Оставь деньги на покупки. |
+          | Сочетания | Начни бой с двумя конями и гамбитом «Почтовый тракт». Сыграй «Шпоры» перед взятием конём. Получишь 280 бонусных очков и ещё один ход до учёта множителей. |
+          | Двор короны | Бери контракты, собирай трофеи, развивай мастерство гамбитов и выбирай таланты героя. В «Цепочках» видно, откуда взялись очки. |
+          | Знамёна и резерв | Поставь «Время» и «Магию» на соседние клетки и активируй оба за бой ради дополнительного хода. После потери бойца можно вызвать пешку на свободное знамя своей половины. |
+          | Шашечная | Открывай постоянные улучшения, стратегии, закалочную и четырёх королей. Торвин защищает союзника, Рагнар атакует издалека, Сайрус даёт второй ход, Леон учит прыгать как конь. |
+          | Закалка | После победы над боссом преврати пешку в Пикинёра, который берёт прямо, или в Жнеца, который возвращается после взятия. |
+          
+          В забегах пять уровней сложности и шесть уровней ИИ. По мере продвижения открываются новые условия, включая туман войны, камни и уток. В лавке встречаются особые и проклятые гамбиты. Проверь штраф до покупки.
+          
+          ## ♜ Классические шахматы
+          
+          Играй вдвоём за одним ПК, против ИИ пяти уровней или по локальной сети. Можно играть без часов или выбрать 5, 10, 15 либо 20 минут. В LAN доступны лобби, чат, выбор цвета и серии до девяти раундов. В сети и против ИИ можно заранее задать один ход.
+          
+          ## Профили и настройки
+          
+          - Три профиля по пять слотов, архив завершённых партий, достижения и коллекции.
+          - Русский и английский интерфейс, подсказки ходов, координаты, настройка эффектов и плейлистов с импортом MP3 и WAV.
+          - `Esc` открывает меню, `F11` переключает полный экран. Правый клик в бою показывает свойства фигуры.
+          
+          [Разборы и таблица боссов](https://github.com/chinoegorka33/Chessbound/blob/v1.0.0/docs/guide.md#boss) · [Как сыграть по сети](https://github.com/chinoegorka33/Chessbound/blob/v1.0.0/docs/guide.md#lan) · [Сообщить об ошибке](https://github.com/chinoegorka33/Chessbound/issues/new)
+          
+          Первый выпуск на GitHub получил номер **1.0.0**. В свойствах готового файла `Chessbound.exe` указана внутренняя версия 2.0.0.
+          END_NOTES
+          printf '\n\nSHA-256 · `%s`\n' "$(sha256sum "$ZIP" | cut -d' ' -f1)" >> RELEASE.md
+      - name: Create the release and attach the game
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: chinoegorka33/Chessbound
+        run: |
+          set -euo pipefail
+          gh release create v1.0.0 "$ZIP" --target "$TARGET" --title 'Chessbound 1.0.0 · Первый релиз' --notes-file RELEASE.md --latest
