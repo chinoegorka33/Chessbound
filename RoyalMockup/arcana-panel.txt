@@ -1,0 +1,303 @@
+<!doctype html><meta charset=utf-8><title>Королевский турнир</title><!-- BoldPixels by YukiPixels, unchanged, https://creativecommons.org/licenses/by-sa/4.0/ -->
+<style>@font-face{font-family:B;src:url(data:font/ttf;base64,FONTDATA)}body{margin:0;background:#130e1c;display:grid;place-items:center;height:100vh}canvas{width:min(100vw,177.77778vh);image-rendering:pixelated}</style><canvas width=1920 height=1080></canvas><script>
+let board=new Image();board.src='data:image/png;base64,BOARDDATA';let sheet=new Image();sheet.src='data:image/png;base64,SHEETDATA';Promise.all([new Promise(ok=>{if(sheet.complete)ok();else sheet.onload=ok}),new Promise(ok=>{if(board.complete)ok();else board.onload=ok}),document.fonts.load('32px B','Шахматы')]).then(()=>{
+let c=document.querySelector('canvas').getContext('2d'),g='#edb962',w='#ffedcd',m='#d6b5d1',d='#150d20',p='#301837',l='#81567e',a='#70deb0'
+function r(x,y,b,h,k){c.fillStyle=k;c.fillRect(x,y,b,h)}
+function t(s,x,y,n=32,k=w,f='center'){c.font=n+'px B';c.textAlign=f;c.fillStyle=k;let z=c.measureText(s);c.fillText(s,x,Math.round(y+(z.actualBoundingBoxAscent-z.actualBoundingBoxDescent)/2))}
+function box(x,y,b,h,k=p,e=l){for(let [i,j] of [[0,e],[2,k]]){r(x+i,y+6,b-i*2,h-12,j);r(x+6,y+i,b-12,h-i*2,j);r(x+3+i,y+3+i,b-6-i*2,h-6-i*2,j)}}
+function btn(x,y,b,s,k='#4f285d',e='#96649b',q=w){box(x,y,b,60,k,e);r(x+6,y+52,b-12,6,'#160d203f');t(s,x+b/2,y+28,32,q)}
+function gem(x,y,k){for(let i=-3;i<=3;i++)r(x-7+2*Math.abs(i),y+i*2,14-4*Math.abs(i),2,k)}
+function piece(i,x,y,j=0,u=5){let colors=['180f23 ebc097 b97060 fff2ca','180f23 65547e 403554 9981ae','180f23 c4778d 8d425f ffa99e','180f23 89b7e5 496497 c9f7ff','180f23 f2c69a 328885 99ffdf','180f23 eeb856 b2693b ffe69d'].map(s=>s.split(' '))[j];for(let z=0;z<256;z++){let h='#o+*'.indexOf('SPRITES'[i*256+z]);if(h>=0)r(x+(z%16-8)*u,y+((z>>4)-8)*u,u,u,'#'+colors[h])}}
+r(0,0,1920,1080,d)
+c.imageSmoothingQuality='high'
+c.drawImage(board,432,16,1056,832)
+r(560,41,37,736,'#301736');r(597,780,726,39,'#301736')
+for(let i=0;i<10;i++){t(10-i,578,79+73.6*i,28,w);t('abcdefghij'[i],635+72.4*i,799,28,w)}
+function trim(x,y,b,h){
+for(let j of [y+7,y+h-9]){r(x+9,j,b-18,2,'#65406b');r(x+10,j,38,2,g);r(x+b-48,j,38,2,g)}
+for(let i of [x+8,x+b-8])for(let j of [y+8,y+h-8])gem(i,j,g)}
+box(16,16,400,198);box(16,230,400,180);box(16,426,400,464);box(16,906,400,158)
+;['0222002220','2232222221','2332222221','2222222211','0222222110','0022221100','0002211000','0000110000'].forEach((s,y)=>[...s].forEach((v,x)=>{if(+v)r(40+x*7,38+y*7,7,7,['','#aa304e','#f34e63','#ffb9ac'][v])}))
+function coin(){
+let pal=['','#522034','#9f4823','#d97921','#ffbd32','#ffe776','#fff6bd']
+for(let y=-8;y<=8;y++)for(let x=-8;x<=8;x++){
+let q=x*x+y*y,h=x+y<0
+if(q<76)r(256+x*3,67+y*3,3,3,pal[1])
+if(q<70)r(256+x*3,62+y*3,3,3,pal[q>55?h?6:3:q>43?h?4:5:q>33?h?2:6:4])}
+;['10101','11111','01110','01110','01110','11111'].forEach((row,y)=>[...row].forEach((v,x)=>{if(+v)r(250+x*3,55+y*3,3,3,pal[2])}))
+}coin();t('478',392,66,44,g,'right')
+let left=(s,y,n=30,k=w)=>t(s,40,y,n,k,'left')
+left('Раунд 26',126);t('Испытание',392,126,28,g,'right');left('Ходы',166,26,a);t('52 / 52',392,166,26,a,'right');r(40,188,352,8,a)
+left('Ваш путь',262,32)
+for(let i=0;i<8;i++){let x=40+i%4*90,y=290+(i>>2)*52;box(x,y,82,44,i?d:'#603725',i?l:g);t(i+31,x+(i==4||i==5?50:41),y+22,26,i? w:g);if(i==4||i==5)t(i==4?'$':'+',x+18,y+22,24,g)}
+left('Свободный слот',470,36);t('−',380,470,32,g);r(40,504,352,2,l);left('Меню',540,26,m);left('Стратегия этого забега.',588,28)
+btn(36,920,360,'Щит короля','#215049','#509e85');btn(36,990,360,'Передвинуть утку','#2d1c39','#583855','#957786')
+box(1504,16,400,136);t('Всего очков',1704,54,28,m);t('17 791 875',1704,104,52,g)
+box(1504,168,400,680);t('Очки за раунд',1704,206,30);for(let j of [0,1]){box(1528+j*200,238,152,70,j?'#902d49':'#354c8b',j?'#d85c71':'#638dd2');t(j?'1,125':'0',1604+j*200,273,40)}
+t('×',1704,273,34);btn(1528,326,352,'Завершить раунд',g,'#ffe19b',d);r(1528,414,352,2,l);t('Журнал боя',1528,454,32,w,'left');t('Пока без изменений',1704,520,26,m)
+box(1504,864,400,200);['$','O','+'].forEach((s,i)=>{box(1524+i*124,878,112,44,['#354c8b','#215049','#503353'][i]);let X=1580+i*124;for(let [y,row] of ['0011100/0101010/0011000/0001000/0001100/0101010/0011100','0011100/0100010/1000001/1001001/1000001/0100010/0011100','0001000/0001000/0011100/1111111/0011100/0001000/0001000'][i].split('/').entries())for(let x=0;x<7;x++)if(+row[x])r(X-14+x*4,886+y*4,4,4,w)})
+btn(1524,930,360,'Особенности');btn(1524,998,176,'Справочник');btn(1708,998,176,'Настройки')
+box(432,864,1056,200,'#26132f');for(let x of [660,1070]){r(x,964,190,2,l);gem(x==660?660:1260,964,g)}
+for(let x of [446,1274])for(let j=0;j<3;j++)c.drawImage(board,30,70,110,220,x+j*62,878,62,172)
+for(let z of [[16,16,400,198],[16,230,400,180],[16,426,400,464],[1504,16,400,136],[1504,168,400,680],[432,864,1056,200]])trim(...z)
+for(let x of [216,1704]){c.save();c.globalAlpha=.12;piece(3,x,x==216?764:722,5,10);c.restore()}
+let mode=Number(location.search.slice(1))
+const names=['Крепость','Затмение','Гамбит','Прорыв','Корона','Оракул'],nums=['I','II','III','IV','V','VI']
+function star(x,y,k){r(x-4,y,10,2,k);r(x,y-4,2,10,k);r(x-2,y-2,6,6,k)}
+function card(i,x,y,v){
+let [bg,mid,hi]=['192744 345495 8edcff','301a49 653984 d2a1ff','461829 993245 ff8a75','102f35 186963 7af5c3','422239 9d5337 ffd372','23214e 4b4ba1 a9b4ff'][i].split(' ').map(z=>'#'+z)
+let b=v==2?140:132,X=x+b/2,Y=y+78
+box(x,y+5,b,174,'#100b1b','#100b1b');box(x,y,b,174,v==1?'#eed4a1':bg,v==2?hi:g)
+let ink=v==1?'#452338':w
+box(x+6,y+6,b-12,162,v==1?'#eed4a1':bg,v==1?'#a56b41':mid)
+if(v==1)box(x+13,y+32,b-26,98,bg,mid)
+for(let j=-15;j<=15;j++){let h=Math.floor(Math.sqrt(230-j*j));r(X-h*2,Y+j*2,h*4,2,mid)}
+for(let j=-12;j<=12;j++){let h=Math.floor(Math.sqrt(150-j*j));r(X-h*2,Y+j*2,h*4,2,i==1?bg:hi)}
+for(let j of [-1,1]){
+if(v!=1){r(X+j*42-1,y+19,2,103,mid);gem(X+j*42,y+20,hi)}
+star(X+j*36,Y+j*15,hi);star(X+j*28,Y-j*28,w)
+}
+if(i==0)for(let j of [-1,1]){r(X+j*32-8,Y+12,16,24,mid);for(let z of [-8,4])r(X+j*32+z,Y+6,4,8,mid)}
+if(i==2)for(let j=-4;j<=4;j++)r(X+j*8-4,Y-j*6,8,4,g)
+if(i==3)for(let j of [-1,1])for(let n=0;n<4;n++)r(X+j*(24+n*4)-2,Y+12-n*6,4,15,hi)
+if(i==5)for(let j=-5;j<=5;j++)r(X+j*8-4,Y+36-Math.abs(j)*2,8,2,hi)
+sprite(i,X,Y+4)
+t(nums[i],X,y+20,22,v==1?ink:hi)
+r(x+14,y+130,b-28,2,v==1?'#a56b41':mid)
+t(names[i],X,y+148,22,ink)
+}
+let temp=document.createElement('canvas');temp.width=sheet.width;temp.height=sheet.height;let ctx=temp.getContext('2d');ctx.drawImage(sheet,0,0)
+function sprite(i,X,Y){
+let data=ctx.getImageData([7,1,2,3,5,8][i]*128,0,128,128).data
+for(let y=0;y<16;y++)for(let x=0;x<16;x++){let k=((y*8+4)*128+x*8+4)*4;if(data[k+3]&&Math.abs(data[k]-data[0])+Math.abs(data[k+1]-data[1])+Math.abs(data[k+2]-data[2])>12)r(X-32+x*4,Y-32+y*4,4,4,'rgb('+[data[k],data[k+1],data[k+2]]+')')}}
+if(mode==1){let el=c.canvas;el.style.width='auto';el.width=1056;el.height=206;r(0,0,1056,206,d);c.translate(-432,-861)}
+box(432,864,1056,200,'#24132f','#825071');trim(432,864,1056,200)
+for(let x of [502,1418])gem(x,964,g)
+for(let i=0;i<6;i++){let main=c,el=document.createElement('canvas');el.width=132;el.height=179;c=el.getContext('2d');card(i,0,0,0);c=main;c.save();let z=i-2.5;c.translate(960+z*114,958+z*z*1.6);c.rotate(z*.044);c.scale(.95,.95);c.drawImage(el,-66,-89);c.restore()}
+
+// Размеры заданы в пикселях макета 1920 × 1080.
+function castleWall(right){
+  c.save()
+  const x = right ? 1416 : 504
+  c.translate(x,0)
+  if (right) c.scale(-1,1)
+  const end=right ? 94 : 54
+  c.beginPath()
+  c.moveTo(-50,66);c.lineTo(-38,66);c.lineTo(-38,54);c.lineTo(-24,54);c.lineTo(-24,40);c.lineTo(end,40)
+  c.lineTo(end,820);c.lineTo(-24,820);c.lineTo(-24,808);c.lineTo(-38,808);c.lineTo(-38,796);c.lineTo(-50,796)
+  c.closePath();c.clip()
+  r(-50,40,end+50,780,'#20122d')
+  if(right)r(54,40,40,780,'#301736')
+  r(-50,40,104,780,'#20122d')
+  // Stone courses, grid step 2 px. One recessed joint per row.
+  const surfaces=['#301c3d','#2f1b3b','#311c3e','#2e1b3b','#2d1a3a']
+  for(let n=0;n<18;n++){
+    const y=70+n*40,split=n%2?-18:18
+    for(const [x0,x1,j] of [[-50,split,0],[split,52,1]]){
+      const size=x1-x0-2
+      r(x0,y,size,38,surfaces[(n*3+j*2+Math.floor(n/3))%5])
+      r(x0+2,y,size-4,2,'#3b2448')
+      r(x0,y+2,2,34,'#352043')
+      r(x0+size-2,y+2,2,36,'#291737')
+      r(x0,y+36,size,2,'#281635')
+    }
+  }
+  for(const [off,width,tone] of [[0,4,'#1c1029'],[4,4,'#231431'],[8,4,'#271734']]){
+    r(-50+off,40,width,780,tone);r(52-off-width,40,width,780,tone)
+  }
+  r(50,40,4,780,'#482b50');if(!right)r(54,40,2,780,'#301736')
+  r(48,40,2,780,'#190e25')
+  // The ledges join the outer frame without a repeat at the corners.
+  for(let k=0;k<2;k++){
+    c.save();if(k){c.translate(0,860);c.scale(1,-1)}
+    for(let [y,hue,h] of [[40,'#281732',6],[46,'#523259',4],[50,'#3b2349',10],[60,'#2b1838',4],[64,'#452950',4],[68,'#1e112c',4],[72,'#261432',6]])r(-50,y,100,h,hue)
+    c.restore()
+  }
+  // Banner, mirrored placement only. Light always comes from above left.
+  if(right)c.scale(-1,1)
+  function cloth(top,bottom,width,tip,col){
+    r(-width,top,width*2,bottom-top,col)
+    for(let i=0;i<width;i+=2)r(i-width,bottom+Math.floor(i*tip/width/2)*2,2*(width-i),2,col)
+  }
+  c.save();c.translate(2,6)
+  cloth(312,484,36,32,'#190f25');r(-44,300,88,10,'#190f25');c.restore()
+  cloth(308,484,36,32,'#210e2c')
+  cloth(308,482,34,32,'#ae713c')
+  cloth(308,480,32,30,'#f1bd61')
+  cloth(308,478,30,28,'#512056')
+  cloth(308,474,26,26,'#672a68')
+  cloth(308,470,22,22,'#5e2663')
+  r(-30,310,60,8,'#37123f');r(-30,318,60,4,'#451949')
+  for(let i of [-26,18]){r(i,300,8,14,'#2c1135');r(i+2,300,4,14,'#a85e70')}
+  r(-42,302,84,10,'#271027');r(-42,304,84,6,'#a05a32');r(-42,304,84,4,'#f1bb5c');r(-42,304,84,2,'#ffe19a')
+  for(let xx of [-40,40]){
+    r(xx-4,300,8,14,'#693649');r(xx-6,304,12,6,'#b66f35')
+    r(xx-4,302,8,8,'#efb856');r(xx-2,300,4,4,'#fff0ae')
+  }
+  for(let i of [-26,18]){r(i,300,8,14,'#3a1640');r(i+2,300,4,14,'#e1a34b');r(i+2,300,4,4,'#ffe39d')}
+  // Rook woven into the banner
+  let rook=['2200220022','2200220022','2222222222','1111111111','0122222210','0012222100','0012222100','0012222100','0122222210','1111111111','2222222222','1111111111']
+  for(let y=0;y<rook.length;y++)for(let x=0;x<10;x++){let q=+rook[y][x];if(q)r(-20+x*4,380+y*4,4,4,q==1?'#c98341':'#ffce72')}
+  r(-2,398,4,10,'#602661')
+  c.restore()
+}
+
+
+// The six illustrations share one frame and one baseline.
+// Each row has an ink, upper colour, medallion and foil highlight.
+const dyes=[
+ ['#152242','#203962','#2e5690','#91d6ff'],
+ ['#29163d','#3b2056','#67378b','#d4a0ff'],
+ ['#411827','#5b202e','#983740','#ff9785'],
+ ['#0c3034','#104548','#19635e','#74e6bd'],
+ ['#3b1c22','#52242b','#904433','#ffcb6e'],
+ ['#202047','#2c2d60','#464899','#b2baff']]
+const pixels=[7,1,2,3,5,8].map(tile=>{
+  const arr=ctx.getImageData(tile*128,0,128,128).data
+  let dots=[],left=16,right=0,top=16,bottom=0
+  for(let y=0;y<16;y++)for(let x=0;x<16;x++){
+    let k=4*((y*8+4)*128+x*8+4)
+    if(!arr[k+3]||arr[k]==arr[0]&&arr[k+1]==arr[1]&&arr[k+2]==arr[2])continue
+    dots.push([x,y,'rgb('+[arr[k],arr[k+1],arr[k+2]]+')'])
+    left=Math.min(x,left);right=Math.max(x,right);top=Math.min(y,top);bottom=Math.max(y,bottom)
+  }
+  return dots.map(([x,y,color])=>[(x-(left+right+1)/2)*4,(y-(top+bottom+1)/2)*4,color])
+})
+function diamond(cx,cy,n,k){
+ for(let j=0;j<n;j+=2){
+    r(cx-j-2,cy-n+j,2*j+4,2,k)
+    r(cx-j-2,cy+n-2-j,2*j+4,2,k)
+ }
+}
+function disc(x,y,n,k){
+  for(let j=0;j<n;j+=2){
+    const W=2*Math.round(Math.sqrt(n*n-(j+1)*(j+1))/2)
+    r(x-W,y+j,W*2,2,k);r(x-W,y-j-2,W*2,2,k)
+  }
+}
+function shape(x,y,b,h,k){
+  r(x+6,y,b-12,h,k)
+  r(x+2,y+2,4,h-4,k);r(x+b-6,y+2,4,h-4,k)
+  r(x,y+6,2,h-12,k);r(x+b-2,y+6,2,h-12,k)
+}
+function arcFace(i,shift,lit){
+  const [ink,top,halo,accent]=dyes[i]
+  shape(-72,-76,144,160,'#11091c')
+  shape(-70,-78,140,156,lit?'#ffe593':'#d99c57')
+  shape(-68,-76,136,152,'#27152b')
+  shape(-66,-74,132,148,ink)
+  shape(-64,-72,128,110,top)
+  r(-64,24,128,16,top)
+  c.globalAlpha=.42
+  shape(-64,-72,128,110,ink)
+  r(-64,34,128,6,ink)
+  c.globalAlpha=1
+  r(-64,40,128,2,halo)
+  r(-62,-77,124,1,'#ffe19c')
+  c.save();c.translate(shift,0)
+  disc(0,-10,36,halo)
+  c.globalAlpha=.24
+  disc(0,-10,30,accent)
+  c.globalAlpha=1
+  for(let n of [-1,1]){
+    let x=43*n,y=-10-n*15
+    r(x-1,y-5,2,10,accent);r(x-5,y-1,10,2,accent);r(x-3,y-3,6,6,accent);r(x-1,y-1,2,2,w)
+  }
+  for(const [x,y,k] of pixels[i])r(x,y-10,4,4,k)
+  for(let j of [-1,1]){
+    r(j==1?25:-44,-59,19,2,halo)
+    diamond(j*46,-58,6,accent)
+  }
+  t(nums[i],0,-59,22,accent)
+  t(names[i],0,58,24,'#fff0cf')
+  c.restore()
+  if(lit){
+    for(let j of [-1,1])for(let n of [-1,1]){
+      c.save();c.scale(j,n)
+      r(58,80,18,3,'#ffde7a');r(74,65,3,18,'#ffde7a')
+      c.restore()
+    }
+  }
+}
+let centers=[-322,-194,-66,66,194,322]
+let angles=[-.096,-.055,-.018,.018,.055,.096]
+let ys=[966,960,958,958,960,966]
+const layers=[false,true].map(active=>names.map((name,i)=>{
+  let cardCanvas=document.createElement('canvas'),main=c
+  cardCanvas.width=160;cardCanvas.height=172
+  c=cardCanvas.getContext('2d')
+  c.translate(80,86)
+  arcFace(i,active?0:[-6,-6,-2,2,6,6][i],active)
+  c=main
+  return cardCanvas
+}))
+function panel(hot=-1){
+  r(432,864,1056,200,d)
+  box(432,864,1056,200,'#24132f','#825071')
+  trim(432,864,1056,200)
+  for(const x of [496,1424]){
+    r(x-32,963,64,2,'#633657')
+    diamond(x,964,10,'#24132f');diamond(x,964,6,'#cf904c')
+    diamond(x,964,2,'#ffe8a6')
+  }
+  for(const i of [0,5,1,4,2,3].filter(v=>v!=hot).concat(hot)){
+    if(i<0)continue
+    const focus=i==hot
+    
+    c.save()
+    c.translate(960+centers[i]+(hot!=-1&&!focus?Math.sign(i-hot)*13:0),focus?962:ys[i])
+    if(focus)c.scale(1.03,1.03)
+    else c.rotate(angles[i])
+    c.drawImage(layers[+focus][i],-80,-86)
+    c.restore()
+  }
+}
+const canvas=c.canvas
+castleWall(false);castleWall(true)
+const base=document.createElement('canvas')
+base.width=1920;base.height=1080
+base.getContext('2d').drawImage(canvas,0,0)
+function view(i){
+  c.drawImage(base,0,0)
+  panel(i)
+}
+if(mode==2){
+  canvas.style.width='auto';canvas.width=1104;canvas.height=534
+  r(0,0,1104,534,d)
+  t('Было',24,32,28,m,'left');t('Стало',24,294,28,g,'left')
+  c.drawImage(base,432,864,1056,200,24,58,1056,200)
+  c.save();c.translate(24-432,320-864);panel();c.restore()
+}else if(mode==3){
+  canvas.style.width='auto';canvas.width=1056;canvas.height=200
+  c.translate(-432,-864);panel(2)
+}else if(mode==4){
+  canvas.style.width='auto';canvas.width=1056;canvas.height=1200
+  for(let i=0;i<6;i++){c.save();c.translate(-432,i*200-864);panel(i);c.restore()}
+}else{
+  view(-1)
+  let current=-1
+  function select(index){
+    if(index!=current){current=index;view(index)}
+  }
+  canvas.addEventListener('pointermove',ev=>{
+    let b=canvas.getBoundingClientRect(),x=(ev.clientX-b.left)*1920/b.width-960,y=(ev.clientY-b.top)*1080/b.height
+    if(current>=0&&Math.abs(x-centers[current])<=72&&Math.abs(y-962)<=81)return
+    let best=-1
+    for(let i of [3,2,4,1,5,0]){
+      if(i===current)continue
+      const dx=x-centers[i]-(current>=0?Math.sign(i-current)*13:0),dy=y-ys[i]
+      const ca=Math.cos(angles[i]),sa=Math.sin(angles[i])
+      if(Math.abs(dx*ca+dy*sa)<=70&&Math.abs(dy*ca-dx*sa)<=78){best=i;break}
+    }
+    select(best)
+  })
+  canvas.addEventListener('pointerleave',()=>select(-1))
+  window.addEventListener('keydown',e=>{
+    if(e.key=='ArrowLeft')select(current<=0?5:current-1)
+    if(e.key=='ArrowRight')select((current+1)%6)
+    if(e.key=='Escape')select(-1)
+  })
+}
+
+})
+</script>

@@ -1,0 +1,78 @@
+<!doctype html><meta charset=utf-8><title>Королевский турнир</title><!-- BoldPixels by YukiPixels, unchanged, https://creativecommons.org/licenses/by-sa/4.0/ -->
+<style>@font-face{font-family:B;src:url(data:font/ttf;base64,FONTDATA)}body{margin:0;background:#130e1c;display:grid;place-items:center;height:100vh}canvas{width:min(100vw,177.77778vh);image-rendering:pixelated}</style><canvas width=1920 height=1080></canvas><script>
+let board=new Image();board.src='data:image/png;base64,BOARDDATA';let sheet=new Image();sheet.src='data:image/png;base64,SHEETDATA';Promise.all([new Promise(ok=>{if(sheet.complete)ok();else sheet.onload=ok}),new Promise(ok=>{if(board.complete)ok();else board.onload=ok}),document.fonts.load('32px B','Шахматы')]).then(()=>{
+let c=document.querySelector('canvas').getContext('2d'),g='#edb962',w='#ffedcd',m='#d6b5d1',d='#150d20',p='#301837',l='#81567e',a='#70deb0'
+function r(x,y,b,h,k){c.fillStyle=k;c.fillRect(x,y,b,h)}
+function t(s,x,y,n=32,k=w,f='center'){c.font=n+'px B';c.textAlign=f;c.fillStyle=k;let z=c.measureText(s);c.fillText(s,x,Math.round(y+(z.actualBoundingBoxAscent-z.actualBoundingBoxDescent)/2))}
+function box(x,y,b,h,k=p,e=l){for(let [i,j] of [[0,e],[2,k]]){r(x+i,y+6,b-i*2,h-12,j);r(x+6,y+i,b-12,h-i*2,j);r(x+3+i,y+3+i,b-6-i*2,h-6-i*2,j)}}
+function btn(x,y,b,s,k='#4f285d',e='#96649b',q=w){box(x,y,b,60,k,e);r(x+6,y+52,b-12,6,'#160d203f');t(s,x+b/2,y+28,32,q)}
+function gem(x,y,k){for(let i=-3;i<=3;i++)r(x-7+2*Math.abs(i),y+i*2,14-4*Math.abs(i),2,k)}
+function piece(i,x,y,j=0,u=5){let colors=['180f23 ebc097 b97060 fff2ca','180f23 65547e 403554 9981ae','180f23 c4778d 8d425f ffa99e','180f23 89b7e5 496497 c9f7ff','180f23 f2c69a 328885 99ffdf','180f23 eeb856 b2693b ffe69d'].map(s=>s.split(' '))[j];for(let z=0;z<256;z++){let h='#o+*'.indexOf('SPRITES'[i*256+z]);if(h>=0)r(x+(z%16-8)*u,y+((z>>4)-8)*u,u,u,'#'+colors[h])}}
+r(0,0,1920,1080,d)
+c.imageSmoothingQuality='high'
+c.drawImage(board,432,16,1056,832)
+r(560,41,37,736,'#301736');r(597,780,726,39,'#301736')
+for(let i=0;i<10;i++){t(10-i,578,79+73.6*i,28,w);t('abcdefghij'[i],635+72.4*i,799,28,w)}
+function trim(x,y,b,h){
+for(let j of [y+7,y+h-9]){r(x+9,j,b-18,2,'#65406b');r(x+10,j,38,2,g);r(x+b-48,j,38,2,g)}
+for(let i of [x+8,x+b-8])for(let j of [y+8,y+h-8])gem(i,j,g)}
+box(16,16,400,198);box(16,230,400,180);box(16,426,400,464);box(16,906,400,158)
+;['0222002220','2232222221','2332222221','2222222211','0222222110','0022221100','0002211000','0000110000'].forEach((s,y)=>[...s].forEach((v,x)=>{if(+v)r(40+x*7,38+y*7,7,7,['','#aa304e','#f34e63','#ffb9ac'][v])}))
+function coin(){
+let pal=['','#522034','#9f4823','#d97921','#ffbd32','#ffe776','#fff6bd']
+for(let y=-8;y<=8;y++)for(let x=-8;x<=8;x++){
+let q=x*x+y*y,h=x+y<0
+if(q<76)r(256+x*3,67+y*3,3,3,pal[1])
+if(q<70)r(256+x*3,62+y*3,3,3,pal[q>55?h?6:3:q>43?h?4:5:q>33?h?2:6:4])}
+;['10101','11111','01110','01110','01110','11111'].forEach((row,y)=>[...row].forEach((v,x)=>{if(+v)r(250+x*3,55+y*3,3,3,pal[2])}))
+}coin();t('478',392,66,44,g,'right')
+let left=(s,y,n=30,k=w)=>t(s,40,y,n,k,'left')
+left('Раунд 26',126);t('Испытание',392,126,28,g,'right');left('Ходы',166,26,a);t('52 / 52',392,166,26,a,'right');r(40,188,352,8,a)
+left('Ваш путь',262,32)
+for(let i=0;i<8;i++){let x=40+i%4*90,y=290+(i>>2)*52;box(x,y,82,44,i?d:'#603725',i?l:g);t(i+31,x+(i==4||i==5?50:41),y+22,26,i? w:g);if(i==4||i==5)t(i==4?'$':'+',x+18,y+22,24,g)}
+left('Свободный слот',470,36);t('−',380,470,32,g);r(40,504,352,2,l);left('Меню',540,26,m);left('Стратегия этого забега.',588,28)
+btn(36,920,360,'Щит короля','#215049','#509e85');btn(36,990,360,'Передвинуть утку','#2d1c39','#583855','#957786')
+box(1504,16,400,136);t('Всего очков',1704,54,28,m);t('17 791 875',1704,104,52,g)
+box(1504,168,400,680);t('Очки за раунд',1704,206,30);for(let j of [0,1]){box(1528+j*200,238,152,70,j?'#902d49':'#354c8b',j?'#d85c71':'#638dd2');t(j?'1,125':'0',1604+j*200,273,40)}
+t('×',1704,273,34);btn(1528,326,352,'Завершить раунд',g,'#ffe19b',d);r(1528,414,352,2,l);t('Журнал боя',1528,454,32,w,'left');t('Пока без изменений',1704,520,26,m)
+box(1504,864,400,200);['$','O','+'].forEach((s,i)=>{box(1524+i*124,878,112,44,['#354c8b','#215049','#503353'][i]);let X=1580+i*124;for(let [y,row] of ['0011100/0101010/0011000/0001000/0001100/0101010/0011100','0011100/0100010/1000001/1001001/1000001/0100010/0011100','0001000/0001000/0011100/1111111/0011100/0001000/0001000'][i].split('/').entries())for(let x=0;x<7;x++)if(+row[x])r(X-14+x*4,886+y*4,4,4,w)})
+btn(1524,930,360,'Особенности');btn(1524,998,176,'Справочник');btn(1708,998,176,'Настройки')
+box(432,864,1056,200,'#26132f');for(let x of [660,1070]){r(x,964,190,2,l);gem(x==660?660:1260,964,g)}
+for(let x of [446,1274])for(let j=0;j<3;j++)c.drawImage(board,30,70,110,220,x+j*62,878,62,172)
+for(let z of [[16,16,400,198],[16,230,400,180],[16,426,400,464],[1504,16,400,136],[1504,168,400,680],[432,864,1056,200]])trim(...z)
+for(let x of [216,1704]){c.save();c.globalAlpha=.12;piece(3,x,x==216?764:722,5,10);c.restore()}
+let mode=Number(location.search.slice(1))
+const names=['Крепость','Затмение','Гамбит','Прорыв','Корона','Оракул'],nums=['I','II','III','IV','V','VI']
+function star(x,y,k){r(x-4,y,10,2,k);r(x,y-4,2,10,k);r(x-2,y-2,6,6,k)}
+function card(i,x,y,v){
+let [bg,mid,hi]=['192744 345495 8edcff','301a49 653984 d2a1ff','461829 993245 ff8a75','102f35 186963 7af5c3','422239 9d5337 ffd372','23214e 4b4ba1 a9b4ff'][i].split(' ').map(z=>'#'+z)
+let b=v==2?140:132,X=x+b/2,Y=y+78
+box(x,y+5,b,174,'#100b1b','#100b1b');box(x,y,b,174,v==1?'#eed4a1':bg,v==2?hi:g)
+let ink=v==1?'#452338':w
+box(x+6,y+6,b-12,162,v==1?'#eed4a1':bg,v==1?'#a56b41':mid)
+if(v==1)box(x+13,y+32,b-26,98,bg,mid)
+for(let j=-15;j<=15;j++){let h=Math.floor(Math.sqrt(230-j*j));r(X-h*2,Y+j*2,h*4,2,mid)}
+for(let j=-12;j<=12;j++){let h=Math.floor(Math.sqrt(150-j*j));r(X-h*2,Y+j*2,h*4,2,i==1?bg:hi)}
+for(let j of [-1,1]){
+if(v!=1){r(X+j*42-1,y+19,2,103,mid);gem(X+j*42,y+20,hi)}
+star(X+j*36,Y+j*15,hi);star(X+j*28,Y-j*28,w)
+}
+if(i==0)for(let j of [-1,1]){r(X+j*32-8,Y+12,16,24,mid);for(let z of [-8,4])r(X+j*32+z,Y+6,4,8,mid)}
+if(i==2)for(let j=-4;j<=4;j++)r(X+j*8-4,Y-j*6,8,4,g)
+if(i==3)for(let j of [-1,1])for(let n=0;n<4;n++)r(X+j*(24+n*4)-2,Y+12-n*6,4,15,hi)
+if(i==5)for(let j=-5;j<=5;j++)r(X+j*8-4,Y+36-Math.abs(j)*2,8,2,hi)
+sprite(i,X,Y+4)
+t(nums[i],X,y+20,22,v==1?ink:hi)
+r(x+14,y+130,b-28,2,v==1?'#a56b41':mid)
+t(names[i],X,y+148,22,ink)
+}
+let temp=document.createElement('canvas');temp.width=sheet.width;temp.height=sheet.height;let ctx=temp.getContext('2d');ctx.drawImage(sheet,0,0)
+function sprite(i,X,Y){
+let data=ctx.getImageData([7,1,2,3,5,8][i]*128,0,128,128).data
+for(let y=0;y<16;y++)for(let x=0;x<16;x++){let k=((y*8+4)*128+x*8+4)*4;if(data[k+3]&&Math.abs(data[k]-data[0])+Math.abs(data[k+1]-data[1])+Math.abs(data[k+2]-data[2])>12)r(X-32+x*4,Y-32+y*4,4,4,'rgb('+[data[k],data[k+1],data[k+2]]+')')}}
+if(mode==1){let el=c.canvas;el.style.width='auto';el.width=1056;el.height=206;r(0,0,1056,206,d);c.translate(-432,-861)}
+box(432,864,1056,200,'#24132f','#825071');trim(432,864,1056,200)
+for(let x of [502,1418])gem(x,964,g)
+for(let i=0;i<6;i++){let main=c,el=document.createElement('canvas');el.width=132;el.height=179;c=el.getContext('2d');card(i,0,0,0);c=main;c.save();let z=i-2.5;c.translate(960+z*114,958+z*z*1.6);c.rotate(z*.044);c.scale(.95,.95);c.drawImage(el,-66,-89);c.restore()}
+})
+</script>

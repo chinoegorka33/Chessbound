@@ -1,0 +1,30 @@
+# Personal data
+Saves/
+.env
+.env.*
+*.pfx
+*.pem
+*.key
+*.user
+*.suo
+.vs/
+.idea/
+
+# Local tools and build outputs
+/.tools/
+/bin/
+/obj/
+/dist/
+/Статические сборки/
+graphify-out/
+node_modules/
+*.log
+*.dump
+*.tmp
+Thumbs.db
+.DS_Store
+
+# Local test sessions
+/.audit-*/
+/.battle-check/
+/.ui-review-*/

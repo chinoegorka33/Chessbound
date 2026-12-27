@@ -1,0 +1,5 @@
+interface:
+  display_name: "Chessbound UI"
+  short_description: "Пиксельные игровые меню и королевские арканы"
+  brand_color: "#805078"
+  default_prompt: "Используй $chessbound-ui для создания игрового экрана в пиксельном стиле Chessbound."
