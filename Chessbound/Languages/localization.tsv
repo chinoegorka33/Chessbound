@@ -695,25 +695,8 @@ CHESSBOUND	CHESSBOUND
 {0} · базовая цена {1} монет	{0} · base price: {1} coins
 Лучшие забеги	Best runs
 Здесь появятся результаты завершённых забегов.	Finished runs will appear here.
-Профессор Пешкин	Professor Pawnsworth
-Обучение рогалику	Roguelike tutorial
 Дальше	Next
-Пропустить обучение	Skip tutorial
 Понятно	Got it
-Я профессор Пешкин. Проведу тебя до первого босса. Сверху — маршрут: обычные бои, лавки и комнаты боссов.	I'm Professor Pawnsworth. I'll guide you to your first boss. The route at the top shows regular battles, shops and boss rooms.
-Ты играешь белыми. Нажми на свою фигуру, чтобы увидеть доступные клетки, затем нажми на одну из них. Чтобы выиграть бой, поставь мат.	You play White. Click one of your pieces to see where it can move, then click a highlighted square. Checkmate to win the battle.
-Взятия приносят очки, а потери отнимают их. Нажми на фигуру, чтобы слева увидеть её свойства. Когда король под шахом, сначала выведи его из-под удара.	Captures earn points, and losing pieces costs points. Click a piece to inspect it on the left. If your king is in check, get it out of danger first.
-Сердца — это жизни на весь забег. Поражение или второй пат подряд отнимают одну жизнь. Когда жизни закончатся, забег завершится.	Hearts are your lives for the whole run. A loss or a second stalemate in a row costs one life. When you run out, the run ends.
-Следи за числом оставшихся ходов. Если счётчик дойдёт до нуля, бой проигран. При победе каждый неиспользованный ход даёт {0} базовых очков.	Watch your remaining moves. You lose the battle if the counter reaches zero. Win to earn {0} base points for every unused move.
-Здесь виден общий счёт с множителями сложности. Монеты трать в лавке между боями. Шашки выдаются за победы над боссами и нужны в Шашечной.	This is your total score, including difficulty multipliers. Spend coins in shops between fights. Defeat bosses to earn tokens for the Token Shop.
-Итог боя — в центре, журнал — справа. Множитель меняет очки раунда, затем они переходят в общий счёт.	The battle result is in the center and the log is on the right. Round points are multiplied and added to your total.
-Это лавка. Выбери товар, чтобы прочитать его эффект и условия. Покупки стоят монет, а некоторые усиления требуют выбрать фигуру.	Welcome to the shop. Select an item to read its effect and conditions. Purchases cost coins, and some upgrades ask you to choose a piece.
-Здесь можно обновить непроданные товары. Наведи курсор на «Обновить», чтобы узнать шансы выпадения. На базовой сложности выпадают только обычные товары.	Use this button to refresh unsold items. Hover over Refresh to see the drop chances. Only Common items appear on Basic difficulty.
-В «Усилениях» видны покупки и срок их действия. Когда будешь готов, нажми «В бой». Покупать что-либо для выхода из лавки не обязательно.	Upgrades shows what you've bought and how long each effect lasts. When you're ready, choose Fight. You can leave the shop without buying anything.
-В справочнике есть стоимость взятий, правила рогалика и все товары лавки. Продолжай по маршруту: впереди Чёрный маршал.	The guide lists capture values, roguelike rules and every shop item. Follow the route to face the Black Marshal.
-Это последняя лавка перед Чёрным маршалом. Проверь свои товары и жизни, затем переходи к бою.	This is the last shop before the Black Marshal. Check your items and lives, then head into battle.
-Вот Чёрный маршал. Слева указаны его подкрепления, особые условия и награда в шашках. Проверь лимит ходов и поставь мат.	Meet the Black Marshal. The panel on the left lists his reinforcements, special rules and token reward. Watch the move limit and go for checkmate.
-Маршал устоял. Чтобы открыть следующую сложность, нужно победить первого босса в базовом забеге. Попробуй снова в новом забеге.	The Marshal held his ground. Defeat the first boss in a Basic run to unlock the next difficulty. You can try again in a new run.
 Походный кошель	Field Purse
 Сразу получи 12 монет.	Gain 12 coins immediately.
 Ополченец	Footman
@@ -905,7 +888,6 @@ CHESSBOUND	CHESSBOUND
 За потерю каждой фигуры начисляется ещё {0} очков штрафа до применения защиты.	Losing a piece costs another {0} points before protection applies.
 За победу {0} базовых монет.	Earn {0} base coins for a victory.
 Множитель очков ×{0:0.##}	Score multiplier ×{0:0.##}
-Купленные товары отмечены на витрине. Когда будешь готов, нажми «В бой». Можно уйти из лавки и без покупок.	Purchased items are marked on the shelf. When you're ready, choose Fight. You can leave without buying anything.
 Перед каждым шестым боем можно осмотреть фигуры и варианты улучшения у кузнеца.	Browse your pieces and their upgrade options at the forge before every sixth fight.
 Обычные стратегии	Common Strategies
 Редкие стратегии	Rare Strategies
@@ -958,11 +940,6 @@ CHESSBOUND	CHESSBOUND
 За победу над первым боссом дают 1 шашку, над вторым — 2, и так далее.	Defeating the first boss earns 1 token, the second earns 2, and so on.
 Уровни фигур	Piece levels
 До {0} клеток	Up to {0} squares
-Выбери белую фигуру. Отметки покажут, куда она может пойти.	Select a white piece. The markers show where it can move.
-Выбери отмеченную клетку.	Select a marked square.
-Чёрные ходят. Дождись ответа соперника.	Black to move. Wait for the reply.
-Взятия дают очки, потери их отнимают. Нажми на фигуру, чтобы узнать её свойства.	Captures earn points and losses cost points. Select a piece to inspect it.
-Поражение или два пата подряд отнимают одну жизнь. Когда сердце опустеет, забег закончится.	A loss or two consecutive stalemates cost one life. Your run ends when the heart is empty.
 Стратегии открыты в профиле. Начни новый забег.	Strategies are unlocked in your profile. Start a new run to use them.
 Стратегии откроются после трёх покупок улучшений в Шашечной.	Buy three upgrades in the Token Shop to unlock strategies.
 Следующий выбор стратегии перед боем {0}.	Next strategy choice before battle {0}.
@@ -1360,7 +1337,6 @@ CHESSBOUND	CHESSBOUND
 Вниз	Down
 Древо улучшений	Upgrade Tree
 Открыто {0} из {1}	{0} of {1} unlocked
-Вход стоит {0} монет. Победа над боссом восстанавливает все визиты.	Entry costs {0} coins. Defeating a boss restores all visits.
 По одной бесплатной попытке каждого вида	One free attempt of each kind
 Понижение использовано	Demotion used
 Понижение недоступно	Cannot demote
@@ -1797,3 +1773,22 @@ CHESSBOUND	CHESSBOUND
 Розыгрыш при сборе отряда	Revealed during recruitment
 Базовый состав · {0} фигур	Base army · {0} pieces
 Для «Искры» нужна цель для «Прорыва».	Spark requires a target for Breakthrough.
+Точный выбор	Precise choice
+Нажми на бойца или осложнение при сборе отряда. Четыре замены на весь сбор.	Click a fighter or challenge during the draft. Four individual rerolls per draft.
+Тактики	Tactics
+Каждое применение приёма добавляет 5% его базовых очков к следующим применениям в забеге.	Each use adds 5% of the tactic's base score to future uses in this run.
+Знамёна	Banners
+Открывает знамёна на доске и вызов резерва.	Unlock board banners and calling in a reserve.
+Трофеи	Trophies
+Победи босса с половиной отряда и запасом более половины ходов.	Defeat a boss with at least half the army and more than half the moves remaining.
+Пятый боец	Fifth fighter
+Ещё одна фигура в стартовом отряде. Вес учитывается в общем лимите.	Draft one extra fighter within your army limit.
+Стойкость I	Endurance I
+Стойкость II	Endurance II
++1 жизнь в забеге.	+1 life per run.
+Ещё одна жизнь в забеге.	One more life per run.
+Пешка 1   ·   Конь 2   ·   Слон 3   ·   Ладья 4   ·   Ферзь 6	Pawn 1   ·   Knight 2   ·   Bishop 3   ·   Rook 4   ·   Queen 6
+Боссы	Bosses
+Король + 5 фигур · лимит {0}	King + 5 pieces · limit {0}
+Нажми на вражеского короля или любую фигуру врага, если короля нет. После победы откроется запись в разделе «Боссы».	Select the enemy king or, if absent, any enemy piece. Victory adds an entry under Bosses.
+Чтобы открыть «{0}», победи босса №{1} на сложности «{2}» в бою {3}.	To unlock {0}, defeat boss #{1} on {2} in battle {3}.
