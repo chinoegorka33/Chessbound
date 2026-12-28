@@ -1823,3 +1823,140 @@ CHESSBOUND	CHESSBOUND
 Выберите кубик в сумке, чтобы выбросить его.	Select a die in the bag to discard it.
 Кубик выброшен.	Die discarded.
 Действует · {0}	Active · {0}
+Новичок	Novice
+Великий полководец тоже когда-то сделал свой первый ход.	Even the greatest general once made a first move.
+Без ферзей и закалки у противника	No enemy queens or tempered units
+Без особых клеток, рек и камней	No special tiles, rivers or boulders
+Пора доказать, чего стоит твоя корона.	Time to prove your crown is worth wearing.
+У босса камень и 5 клеток реки	Boss fights have 1 boulder and 5 river tiles
+Встречаются обычные клетки	Common tiles appear
+Завсегдатай	Regular
+Ты знаешь правила. Теперь научись их использовать.	You know the rules. Now use them.
+Ферзь после первого босса	A queen after the first boss
+Река и камень в 25% боёв и у боссов	River and boulder in 25% of fights and all boss fights
+Враг использует обычные клетки	Enemies use common tiles
+Цены ×1,2	Prices ×1.2
+Сталь закаляется в огне.	Steel is tempered in fire.
+После босса +1 закалённая фигура	+1 tempered enemy after each boss
+1 случайный модификатор	1 random modifier
+Комбинации преград и особых клеток	Obstacles and special tiles combine
+Случайное усиление армии босса	Random boss army boost
+Каждая ошибка имеет цену.	Every mistake has a price.
+2 модификатора, клетки в каждом бою	2 modifiers and tiles in every battle
+Засады в тумане и раскол камней	Fog ambushes and boulder breaks
+Усиленные армии боссов	Stronger boss armies
+Ультра	Ultra
+Здесь выживают только достойные короны.	Only those worthy of the crown survive.
+Ферзи после 1-го и 3-го боссов	Queens after bosses 1 and 3
+3 модификатора, легендарные клетки	3 modifiers and legendary tiles
+Элита каждые 5 уровней	Elites every 5 levels
+Враг сочетает порталы и закалку	Enemies combine portals and tempering
+Шахматный мир желает твоей гибели.	The entire chess world wants you dead.
+3 модификатора и все правила Ультры	3 modifiers and all Ultra rules
+Элита каждые 5 уровней, сильнее боссы	Elites every 5 levels and stronger bosses
+После босса — 1 из 3 проклятий	Choose 1 of 3 curses after each boss
+Монетка	Coin
+Раз в 3 хода появляется монета. Подберёте её вы — получите 1 монету. Подберёт противник — потеряете 5.	A coin appears every 3 moves. Collect it for 1 gold. Lose 5 if an enemy collects it.
+Подведи коня к третьему ходу. Если его опередит враг, потеряешь 5 монет.	Bring a knight near on move three. Beat the enemy to the coin.
+Яростная	Fury
+Завершите ход здесь. Следующее взятие этой фигурой принесёт на 100% больше очков.	Finish a move here for +100% points on this piece’s next capture.
+Заряди ладью перед взятием ферзя. Не отдавай такую цель разъярённому врагу.	Charge a rook before taking a queen. Avoid giving an enraged enemy a valuable target.
+Укрепление	Fort
+Фигуру, которая завершила ход на этой клетке, нельзя взять в течение следующего хода соперника.	A piece landing here is protected for the next enemy move.
+Прикрой проход пешкой. Защищённого врага обойди или выжди ход.	Block a file with a pawn. Wait a turn before attacking a fortified enemy.
+Ледышка	Ice
+Фигура скользит ещё на одну клетку в направлении движения, если та свободна.	Slide one extra square in the same direction if it is free.
+Скользни за линию защиты. Враг может так же проскочить мимо твоей пешки.	Glide behind the defence. The enemy can slip past your pawn too.
+Смотровая	Lookout
+Рассеивает туман в радиусе 5 клеток от центра Смотровой.	Occupy this tile to clear fog within five squares.
+Поставь дозорного возле камня. Сбей вражеского дозорного, чтобы вернуть укрытие.	Post a lookout near a boulder. Take the enemy scout to recover cover.
+Паутина	Web
+Противник, попавший в сеть, пропускает следующий ход этой фигурой. Паутина восстанавливается 3 хода.	An enemy caught here misses its next move. Recharges in three moves.
+Замани ладью в сеть и атакуй с фланга. Враг может разрядить паутину пешкой.	Lure a rook into the web. An enemy pawn can trigger the trap first.
+Наковальня	Anvil
+Простойте здесь 2 хода и выберите превращение в пешку, коня, ладью или слона. Закалка сохраняется.	Stay for two moves to transform into a pawn, knight, rook or bishop. Tempering carries over.
+Выбери стоящую фигуру и нажми на неё ещё раз. Не дай чужой пешке стать ладьёй.	Select the piece twice to transform it. Stop an enemy pawn becoming a rook.
+Земля	Earth
+Если за 3 хода никто не займёт клетку, она разрушится. На неё нельзя будет встать или перепрыгнуть через неё.	After three moves without an occupant the ground collapses. Nobody can land here or jump across.
+Оставь проход пустым, чтобы отрезать коня. Враг может занять землю и сбросить отсчёт.	Leave a gap to close it to knights. An enemy can reset the timer by landing.
+Портал	Portal
+На доске две пары порталов. Можно перейти на второй портал своей пары, если выход свободен.	Portals come in two colour pairs. You may travel to the matching portal if it is free.
+Войди в портал и выбери переход. Займи выход портала того же цвета, чтобы закрыть его для врага.	Enter and choose travel. Block an enemy exit by taking the matching square.
+Конюшня	Stable
+Союзная фигура на Конюшне может один раз сделать ход конём.	A friendly piece on this tile can move as a knight once.
+Перепрыгни пешку ладьёй. Учитывай внезапный шах конём от любой вражеской фигуры.	Vault a pawn with a rook. Watch for unexpected knight checks.
+Баллиста	Ballista
+Один раз фигура может взять противника ровно в 2 клетках по прямой, оставаясь на месте. По королю стрелять нельзя.	Once, take a target exactly two squares away along a rank or file without moving. Kings are immune.
+Расстреляй ладью через пешку. Уведи фигуру со второй клетки от вражеской баллисты.	Shoot through a pawn. Move away from the second square in the enemy line of fire.
+Кристалл эха	Echo crystal
+Создаёт копию последнего использованного кубика.	Copies the last die you used.
+Используй кубик перед входом и освободи место в сумке. Враг может перекрыть доступ.	Roll a die and keep a slot free before entering. The enemy can block access.
+Зеркало душ	Soul mirror
+Создаёт на симметричной клетке копию вошедшей фигуры. Копия живёт 2 хода.	Creates a copy on the opposite square for two moves.
+Выведи копию в тыл врага. Займи симметричное поле, чтобы помешать его копии.	Send a copy behind enemy lines. Occupy the opposite square to prevent an enemy copy.
+Громовой разлом	Thunder rift
+Взятие на разломе оглушает соседних противников. Один ход они не смогут двигаться.	A capture here stuns adjacent enemies for one move.
+Бери пешку возле двух ладей. Против вражеского разлома рассредоточь отряд.	Take a pawn between two rooks. Spread your units out near an enemy rift.
+Алтарь жертвоприношения	Sacrificial altar
+Пожертвуйте своей фигурой и заберите фигуру соперника той же стоимости. Короля выбрать нельзя.	Sacrifice your piece for an equal-value enemy anywhere on the board. Kings are immune.
+Выбери равную цель на всей доске. Враг может обменять слона на твоего коня.	Trade a bishop for a knight. Expect the enemy to do the same.
+Пески времени	Sands of time
+При гибели фигура вернётся сюда, если клетка свободна. Дальность хода уменьшится вдвое. Пешки не слабеют, а закалённая фигура только теряет закалку.	On death, return here if the tile is free, at half range. Pawns are unaffected and tempered pieces only lose tempering.
+Освободи точку возврата перед боем. Займи чужие пески, чтобы сорвать возвращение.	Leave your return point free. Occupy the enemy’s sands to prevent a return.
+Королевский трон	Royal throne
+Король может взойти на трон при живом ферзе. Пока король на троне и жив хотя бы один союзный ферзь, короля нельзя взять.	A king may enter and remain protected while at least one friendly queen lives.
+Защити своего ферзя. Уничтожь последнего ферзя врага, чтобы вернуть шах.	Defend your queen. Take the enemy’s last queen to restore checks.
+Чёрная дыра	Black hole
+Каждые 4 хода ближайший противник притягивается на одну клетку. В центре дыры фигура уничтожается.	Every four moves the nearest enemy is pulled one square closer. The centre destroys it.
+Подставь врага под притяжение. Он может заслонить путь другой фигурой.	Lure an enemy close. Another piece can block the pull.
+Гнездо феникса	Phoenix nest
+Посетите гнездо, чтобы получить право феникса. После потери трёх фигур самая ценная из них воскреснет здесь.	Visit the nest. After three losses your most valuable lost unit returns here.
+Оставь гнездо свободным после третьей потери. Заблокируй вражеское гнездо пешкой.	Keep your nest free. Block your opponent’s nest with a pawn.
+Клетка судьбы	Fate
+В начале боя выберите один из трёх случайных эффектов плиток. По возможности его сила удваивается.	Choose one of three random effects before battle, doubled where possible.
+Выбери усиленную Монетку ради +2. Перехват противником обойдётся уже в 10 монет.	A doubled coin gives 2 gold. Enemy interception costs 10.
+Река	River
+Вода перекрывает путь. Через неё прыгает только конь. На воду встать нельзя.	Water blocks movement. Only knights may jump across. No piece can land on water.
+Спрячься от ладьи за водой. Следи за конём на другом берегу.	Shelter from a rook across the water. Watch the knight on the other bank.
+Большой камень	Boulder
+Скрывает восемь соседних клеток туманом. Удар уничтожает камень и атакующую фигуру. Туман исчезает, сквозь обломки можно пройти, но на них нельзя остановиться.	Fog hides adjacent squares. Striking the rock destroys it and your piece. Fog lifts. Pieces can cross the rubble but cannot stop on it.
+Разбей камень пешкой, чтобы открыть линию ладье. На «Сложном» и выше враг тоже жертвует фигурами.	Break the rock with a pawn to open a rook file. From Hard onward the enemy can sacrifice pieces too.
+Клетки	Tiles
+Враг на старте	Initial enemies
+После босса	After a boss
+Финал	Final
+Правила забега	Run rules
+Сложность закрыта	Difficulty locked
+Сложность открыта	Difficulty unlocked
+Доступна с начала игры	Available from the start
+Как открыть	How to unlock
+Пройди «{0}»	Complete “{0}”
+Пройдено · «{0}»	Cleared · “{0}”
+Доступно с уровня «Завсегдатай».	Available from Regular.
+Обычные	Common
+Необычные	Uncommon
+Редкие	Rare
+Эпические	Epic
+Легендарные	Legendary
+Преграды	Terrain
+Выбери действие	Choose an action
+Прыжок	Leap
+Жертва	Sacrifice
+Обычный ход	Normal move
+Выбери проклятие	Choose a curse
+Клетка судьбы · двойная сила	Fate · double power
+Проклятие	Curse
+Спешка · −5 ходов	Haste · −5 moves
+Дань · −3 монеты за бой	Tribute · −3 gold per battle
+Страж · +1 ладья врагу	Guard · +1 enemy rook
+Мгла · туман войны	Mist · fog of war
+Голод · цены +25%	Famine · prices +25%
+Гранит · ещё один камень	Granite · extra boulder
+Клеймо · ещё одна закалка	Brand · extra tempered unit
+Осада · ещё один конь	Siege · extra enemy knight
+Обломки	Rubble
+Сквозь обломки можно пройти, но останавливаться здесь нельзя.	Cross the rubble but do not stop here.
+Земля разрушена. Нельзя пройти или перепрыгнуть.	Collapsed ground blocks movement and jumps.
+Исчерпано	Spent
+Нажми повторно	Select again
+Дальность уменьшена вдвое	Range halved
