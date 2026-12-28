@@ -1657,7 +1657,6 @@ CHESSBOUND	CHESSBOUND
 Сыграно за бой	Used this battle
 Условие выполнено	Condition met
 Условие не выполнено	Condition unmet
-Обновить всё · {0}	Reroll all · {0}
 Купи кубики в лавке и используй их в свой ход.	Buy dice in the shop and play them on your turn.
 Гамбиты продаются в лавке. Подбери их под свой отряд.	Buy gambits that suit your squad in the shop.
 Одно применение · хранится до использования	Single use · keep until played
@@ -1671,7 +1670,6 @@ CHESSBOUND	CHESSBOUND
 Использован	Used
 Кубик в сумке	Die added to bag
 Сумка · {0}/6	Bag · {0}/6
-Обновление меняет товары во всех отделах.	Reroll changes stock in every section.
 Один кубик за ход · три за бой	One die per turn · three per battle
 Пока пусто	Nothing here yet
 Кубики · {0}/6	Dice · {0}/6
@@ -1792,3 +1790,36 @@ CHESSBOUND	CHESSBOUND
 Король + 5 фигур · лимит {0}	King + 5 pieces · limit {0}
 Нажми на вражеского короля или любую фигуру врага, если короля нет. После победы откроется запись в разделе «Боссы».	Select the enemy king or, if absent, any enemy piece. Victory adds an entry under Bosses.
 Чтобы открыть «{0}», победи босса №{1} на сложности «{2}» в бою {3}.	To unlock {0}, defeat boss #{1} on {2} in battle {3}.
+Открой «{0}» в Шашечной.	Unlock “{0}” in the Token Shop.
+Открепить фигуру	Unpin piece
+Закрепить фигуру	Pin piece
+Закрепление снято.	Pin removed.
+Закреплено · {0}/{1}	Pinned · {0}/{1}
+Чтобы выбрать другую фигуру, открепи одну со звездой.	Unpin a starred piece to free up a slot.
+Перенос закрепляет одну фигуру, обмен закрепляет обе.	Moving pins one piece. Swapping pins both.
+Трофей III	Trophy III
+Трофей IV	Trophy IV
+Трофей V	Trophy V
+Бережный ход III	Careful Play III
+Бережный ход IV	Careful Play IV
+Бережный ход V	Careful Play V
+Запас темпа II	Reserve Tempo II
+Запас темпа III	Reserve Tempo III
+Запас темпа IV	Reserve Tempo IV
+Новый товар II	Fresh Stock II
+Новый товар III	Fresh Stock III
+Новый товар IV	Fresh Stock IV
+Новый товар V	Fresh Stock V
+Новый товар VI	Fresh Stock VI
+Открывает наём бойцов в Совете короны.	Unlocks recruitment in the Crown Council.
+Закрепи позиции до трёх своих фигур в Совете короны.	Pin up to three of your pieces in the Crown Council.
+Ещё одно бесплатное обновление за визит в лавку.	One more free refresh per shop visit.
+Взятие · +{0} очков	Capture · +{0} points
+Потеря · штраф меньше на {0} очков	Loss · penalty reduced by {0} points
+Ходы в каждом бою · +{0}	Moves per battle · +{0}
+Бесплатные обновления за визит · {0}	Free refreshes per visit · {0}
+Ваши гамбиты	Your gambits
+Обновляется только выбранный отдел.	Only the selected section will be rerolled.
+Выберите кубик в сумке, чтобы выбросить его.	Select a die in the bag to discard it.
+Кубик выброшен.	Die discarded.
+Действует · {0}	Active · {0}
