@@ -1,0 +1,70 @@
+name: Package Chessbound
+on:
+  workflow_dispatch:
+    inputs:
+      commit:
+        description: Reviewed public main commit
+        required: true
+      epoch:
+        description: Source commit time in Unix seconds
+        required: true
+      sha256:
+        description: SHA-256 of the tested Windows ZIP
+        required: true
+      draft:
+        description: Release draft ID (leave empty for verification only)
+        required: false
+permissions:
+  contents: write
+concurrency: chessbound-windows-zip
+jobs:
+  package:
+    if: github.repository == 'chinoegorka33/Chessbound' && github.ref == 'refs/heads/main'
+    runs-on: windows-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+        env:
+          GIT_CONFIG_COUNT: 1
+          GIT_CONFIG_KEY_0: core.autocrlf
+          GIT_CONFIG_VALUE_0: 'true'
+      - name: Verify the tested package
+        shell: pwsh
+        env:
+          REVIEWED: ${{ inputs.commit }}
+          EPOCH: ${{ inputs.epoch }}
+          EXPECTED: ${{ inputs.sha256 }}
+        run: |
+          if($env:GITHUB_SHA -ne $env:REVIEWED -or $env:EXPECTED -notmatch '^[a-f0-9]{64}$'){throw 'Review the commit and digest'}
+          $v=(Get-Item Chessbound/Chessbound.exe).VersionInfo.ProductVersion.Split('+')[0]
+          if($v -notmatch '^\d+\.\d+\.\d+$'){throw 'Invalid game version'}
+          $name="Chessbound-$v-Windows-x64.zip"
+          $zip=Join-Path $env:RUNNER_TEMP $name
+          & ./.github/package.ps1 -Game Chessbound -Zip $zip -Epoch $env:EPOCH
+          $digest=(Get-FileHash $zip).Hash
+          "PowerShell $($PSVersionTable.PSVersion), $name, SHA-256 $digest"
+          if($digest -ne $env:EXPECTED){throw 'ZIP differs from the tested build'}
+          "ZIP_PATH=$zip" >> $env:GITHUB_ENV
+          "GAME_TAG=v$v" >> $env:GITHUB_ENV
+          "DIGEST=$digest" >> $env:GITHUB_ENV
+      - name: Attach to the selected draft only
+        if: inputs.draft != ''
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DRAFT_ID: ${{ inputs.draft }}
+        run: |
+          if($env:DRAFT_ID -notmatch '^[0-9]+$'){throw 'Invalid draft ID'}
+          $repo=$env:GITHUB_REPOSITORY
+          $draft=gh api "repos/$repo/releases/$env:DRAFT_ID" | ConvertFrom-Json
+          if($LASTEXITCODE -or !$draft.draft -or $draft.target_commitish -ne $env:GITHUB_SHA -or
+             $draft.tag_name -cne $env:GAME_TAG -or !$draft.body.Contains($env:DIGEST)){throw 'Invalid draft'}
+          if($draft.assets.Count){throw 'Draft already has an attachment. Check it locally.'}
+          $name=Split-Path $env:ZIP_PATH -Leaf
+          $uri="https://uploads.github.com/repos/$repo/releases/$env:DRAFT_ID/assets?name=$name"
+          $headers=@{Authorization="Bearer $env:GH_TOKEN"}
+          $file=Invoke-RestMethod $uri -Method Post -Headers $headers -InFile $env:ZIP_PATH -ContentType application/zip
+          if($file.state -ne 'uploaded' -or $file.digest -ne "sha256:$env:DIGEST"){throw 'Check uploaded file'}
