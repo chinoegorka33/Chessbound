@@ -8,9 +8,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/chinoegorka33/Chessbound/releases/download/v1.3.0/Chessbound-1.3.0-Windows-x64.zip"><strong>⬇ Скачать игру 1.3.0 · Windows x64, ZIP</strong></a> &nbsp; ◆ &nbsp;
+  <a href="https://github.com/chinoegorka33/Chessbound/releases/download/v1.3.1/Chessbound-1.3.1-Windows-x64.zip"><strong>⬇ Скачать игру 1.3.1 · Windows x64, ZIP</strong></a> &nbsp; ◆ &nbsp;
   <a href="docs/guide.md">Гайд игрока</a> &nbsp; ◆ &nbsp;
-  <a href="https://github.com/chinoegorka33/Chessbound/releases/tag/v1.3.0">Что в релизе</a>
+  <a href="https://github.com/chinoegorka33/Chessbound/releases/tag/v1.3.1">Что в релизе</a>
 </p>
 
 Выпали два коня, пешка и ладья. В лавке предлагают гамбит, который возвращает ход за каждое взятие конём. Потратить монеты сейчас или поберечь их для Совета короны и нанять ещё одного бойца?
@@ -19,11 +19,19 @@
 
 ## Первый запуск
 
-1. Распакуй [архив игры](https://github.com/chinoegorka33/Chessbound/releases/download/v1.3.0/Chessbound-1.3.0-Windows-x64.zip) в папку, куда можно записывать файлы. Устанавливать .NET отдельно не нужно.
+1. Распакуй [архив игры](https://github.com/chinoegorka33/Chessbound/releases/download/v1.3.1/Chessbound-1.3.1-Windows-x64.zip) в папку, куда можно записывать файлы. Устанавливать .NET отдельно не нужно.
 2. Открой папку `Chessbound` и запусти **`Chessbound.exe`**. Оставь рядом папки ресурсов и DLL.
 3. Для первого забега выбери **Рогалик → Новичок** и свободный слот. Для обычной партии открой **Классику**.
 
 > При обновлении перенеси папку `Saves` целиком к новому `Chessbound.exe`. В ней лежат профили, партии, настройки и твоя музыка.
+
+## ✦ Шашечная
+
+Выбери улучшение на звёздной карте. Справа увидишь, что оно даёт и сколько шашек останется после покупки. У каждого из 51 улучшения свой знак. Например, кубок отмечает «Трофей», а щит — «Бережный ход».
+
+[![Древо улучшений в Шашечной](docs/img/observatory.png)](docs/guide.md#forge)
+
+[Как выбрать короля и сравнить формы закалки](docs/guide.md#forge) · [Как настроить сложность забега](docs/guide.md#difficulty)
 
 ## ♛ Ход белых
 
