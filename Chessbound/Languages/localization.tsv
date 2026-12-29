@@ -609,11 +609,11 @@ CHESSBOUND	CHESSBOUND
 Поражение отнимет ещё одну жизнь.	Defeat costs one extra life.
 Поражение отнимет все жизни. Три взятия отменяют этот штраф.	Defeat costs all lives. Three captures cancel this penalty.
 Поражение отнимет все жизни. Против босса останется одна жизнь, но сгорит до 25 монет.	Defeat costs all lives. Against a boss, keep one life and lose up to 25 coins.
-Выбери фигуру. Каждый её ход даёт +{0} очков.	Choose a piece. Each move it makes earns +{0} points.
-Каждый ход любой твоей фигурой даёт +{0} очков.	Every move with any of your pieces earns +{0} points.
+Выберите фигуру. Каждый её ход даёт +{0} очков.	Choose a piece. Each move it makes earns +{0} points.
+Каждый ход любой вашей фигурой даёт +{0} очков.	Every move with any of your pieces earns +{0} points.
 Ход со взятием даёт ещё +{0} очков.	A capture earns +{0} extra points.
-Используй только одну или две фигуры, чтобы увеличить бонус на 35%.	Move only one or two different pieces to increase the bonus by 35%.
-Используй больше {0} разных фигур, чтобы увеличить бонус на {1}%.	Move more than {0} different pieces to increase the bonus by {1}%.
+Используйте только одну или две фигуры, чтобы увеличить бонус на 35%.	Move only one or two different pieces to increase the bonus by 35%.
+Используйте больше {0} разных фигур, чтобы увеличить бонус на {1}%.	Move more than {0} different pieces to increase the bonus by {1}%.
 Бой с боссом: свыше 5000 очков за раунд дают 20 монет.	In a boss fight, score over 5000 points in the round to earn 20 coins.
 Первое взятие даёт на {0}% больше очков.	The first capture earns {0}% more points.
 Каждое взятие даёт на {0}% больше очков.	Every capture earns {0}% more points.
@@ -623,12 +623,12 @@ CHESSBOUND	CHESSBOUND
 Штраф за первую потерю фигуры меньше на {0}%.	The penalty for your first lost piece is reduced by {0}%.
 Штраф за каждую потерю фигуры меньше на {0}%.	The penalty for each lost piece is reduced by {0}%.
 Победа с потерей не более одной фигуры: +{0} очков.	Win while losing at most one piece: +{0} points.
-Ответь взятием на следующем своём ходу, чтобы вернуть остаток штрафа.	Capture on your next turn to recover the remaining penalty.
+Ответьте взятием на следующем своём ходу, чтобы вернуть остаток штрафа.	Capture on your next turn to recover the remaining penalty.
 Ответное взятие также даёт +50 очков. Победа без потерь: +250 очков и 10 монет.	Capturing in response also earns +50 points. Win without losses: +250 points and 10 coins.
-Восстанови все жизни и получи запасное сердце. Оно один раз спасёт от смертельного урона.	Restore all lives and gain a spare heart that saves you from lethal damage once.
-Сразу восстанови одну жизнь.	Restore one life immediately.
-Восстановил третью жизнь? Получи +500 очков в следующем бою.	Restore your third life to earn +500 points in the next fight.
-Если оставалась одна жизнь, восстанови две.	If you had only one life left, restore two instead.
+Восстановите все жизни и получите запасное сердце. Оно один раз спасёт от смертельного урона.	Restore all lives and gain a spare heart that saves you from lethal damage once.
+Сразу восстановите одну жизнь.	Restore one life immediately.
+За восстановление третьей жизни вы получите 500 очков в следующем бою.	Restore your third life to earn +500 points in the next fight.
+Если оставалась одна жизнь, восстановите две.	If you had only one life left, restore two instead.
 В следующем бою отменяет обычную потерю жизни за поражение.	Prevents the normal life loss from defeat in the next fight.
 Можно купить при полном здоровье. Штрафы контракта действуют отдельно.	Available at full health. Contract penalties apply separately.
 Доступно только при неполном здоровье.	Available only when you have missing health.
@@ -639,9 +639,9 @@ CHESSBOUND	CHESSBOUND
 +{0} к лимиту ходов следующего боя.	+{0} moves to your limit in the next fight.
 −{0} очков за каждый оставшийся ход.	−{0} points per unused move.
 Взятие за первые четыре своих хода отменяет штраф.	Make a capture within your first four turns to cancel the penalty.
-Сделай {0} взятия за первые {1} своих ходов, чтобы снять штраф и получить +{2} очков.	Make {0} captures in your first {1} turns to cancel the penalty and earn +{2} points.
+Сделайте {0} взятия за первые {1} своих ходов, чтобы снять штраф и получить +{2} очков.	Make {0} captures in your first {1} turns to cancel the penalty and earn +{2} points.
 Если выполнить условие и победить босса: ещё +10 монет.	Meet the capture requirement and beat the boss for +10 extra coins.
-Выбери фигуру. Её первое взятие возвращает один ход.	Choose a piece. Its first capture restores one move.
+Выберите фигуру. Её первое взятие возвращает один ход.	Choose a piece. Its first capture restores one move.
 Первые {0} взятия выбранной фигурой возвращают по одному ходу.	Each of the chosen piece’s first {0} captures restores one move.
 Каждое такое взятие даёт +{0} очков.	Each of these captures earns +{0} points.
 Оба взятия за первые пять своих ходов дают ещё один ход.	Make both captures within your first five turns to restore one extra move.
@@ -653,17 +653,17 @@ CHESSBOUND	CHESSBOUND
 Победа без потерь повышает множитель до ×3.	Win without losing a piece to raise the multiplier to ×3.
 Максимум жизней до конца забега уменьшается на одну.	Your maximum health drops by one for the rest of the run.
 При пате действует ×1,05. При поражении очки сгорают, штрафы остаются.	Stalemate gives ×1.05. On defeat, you lose all earned points and keep the penalties.
-Выбери фигуру и улучши её на один шаг.	Choose a piece and upgrade it by one step.
-Выбери фигуру. Она получит один шаг улучшения с шансом 75% или два с шансом 25%.	Choose a piece. It has a 75% chance to gain one upgrade step or a 25% chance to gain two.
-Улучши одну фигуру на два шага или две на один шаг каждую.	Upgrade one piece by two steps or two pieces by one step each.
-Распредели до трёх шагов улучшения между одной или двумя фигурами.	Split up to three upgrade steps between one or two pieces.
+Выберите фигуру и улучшите её на один шаг.	Choose a piece and upgrade it by one step.
+Выберите фигуру. Она получит один шаг улучшения с шансом 75% или два с шансом 25%.	Choose a piece. It has a 75% chance to gain one upgrade step or a 25% chance to gain two.
+Улучшите одну фигуру на два шага или две на один шаг каждую.	Upgrade one piece by two steps or two pieces by one step each.
+Распределите до трёх шагов улучшения между одной или двумя фигурами.	Split up to three upgrade steps between one or two pieces.
 Первое взятие каждой улучшенной фигурой даёт +{0} очков.	The first capture by each upgraded piece earns +{0} points.
-Победа: если все улучшенные фигуры выжили и сделали по взятию, получи +200 очков и 10 монет.	Win with all upgraded pieces alive and at least one capture by each to earn +200 points and 10 coins.
-Найми пешку.	Hire a pawn.
-Найми пешку или коня.	Hire a pawn or knight.
-Найми коня или слона.	Hire a knight or bishop.
-Найми коня, слона или ладью.	Hire a knight, bishop, or rook.
-Боец возвращается в каждом бою забега. На твоей стороне может быть до 16 фигур.	Your recruit returns in every battle. You can have up to 16 pieces on your side.
+Победа: если все улучшенные фигуры выжили и сделали по взятию, получите +200 очков и 10 монет.	Win with all upgraded pieces alive and at least one capture by each to earn +200 points and 10 coins.
+Наймите пешку.	Hire a pawn.
+Наймите пешку или коня.	Hire a pawn or knight.
+Наймите коня или слона.	Hire a knight or bishop.
+Наймите коня, слона или ладью.	Hire a knight, bishop, or rook.
+Боец возвращается в каждом бою забега. На вашей стороне может быть до 16 фигур.	Your recruit returns in every battle. You can have up to 16 pieces on your side.
 Первое взятие наёмной пешкой в каждом бою даёт +40 очков.	The recruited pawn's first capture in each fight earns +40 points.
 Первое взятие бойца в каждом бою даёт +{0} очков.	The recruit's first capture in each fight earns +{0} points.
 Победа приносит 3 монеты, если боец сделал взятие и выжил.	Win with the recruit alive and at least one capture by it to earn 3 coins.
@@ -698,9 +698,9 @@ CHESSBOUND	CHESSBOUND
 Дальше	Next
 Понятно	Got it
 Походный кошель	Field Purse
-Сразу получи 12 монет.	Gain 12 coins immediately.
+Сразу получите 12 монет.	Gain 12 coins immediately.
 Ополченец	Footman
-В начале каждого боя к тебе присоединяется пешка, если в строю есть место.	A pawn joins you at the start of each fight if there is room.
+В начале каждого боя к вам присоединяется пешка, если в строю есть место.	A pawn joins you at the start of each fight if there is room.
 Жалованье	Steady Pay
 Каждая победа приносит на 2 монеты больше.	Earn 2 extra coins for each victory.
 Красные чернила	Red Ink
@@ -714,38 +714,38 @@ CHESSBOUND	CHESSBOUND
 Белый заслон	White Screen
 За каждую потерянную фигуру возвращается до 15 очков штрафа.	Recover up to 15 penalty points per piece lost.
 Конный разведчик	Mounted Scout
-В начале каждого боя к тебе присоединяется конь, если в строю есть место.	A knight joins you at the start of each fight if there is room.
+В начале каждого боя к вам присоединяется конь, если в строю есть место.	A knight joins you at the start of each fight if there is room.
 Советник	The Adviser
-В начале каждого боя к тебе присоединяется слон, если в строю есть место.	A bishop joins you at the start of each fight if there is room.
+В начале каждого боя к вам присоединяется слон, если в строю есть место.	A bishop joins you at the start of each fight if there is room.
 Чистая победа	Clean Victory
 Победа без потерь приносит +5 монет.	Win without losing a piece to earn 5 extra coins.
 Открытая книга	Open Ledger
-Сразу получи 8 монет. За каждую победу получай ещё по 3 монеты.	Gain 8 coins now and 3 extra coins per victory.
+Сразу получите 8 монет. За каждую победу получайте ещё по 3 монеты.	Gain 8 coins now and 3 extra coins per victory.
 Терпеливая рука	Patient Hand
 При победе каждый неиспользованный ход приносит +15 очков.	Gain 15 extra points per unused move when you win.
 Полевой госпиталь	Field Hospital
-Сразу восстанови одну жизнь. Победы с потерей не более одной фигуры дают +100 очков.	Restore one life immediately. Wins with at most one piece lost grant 100 extra points.
+Сразу восстановите одну жизнь. Победы с потерей не более одной фигуры дают +100 очков.	Restore one life immediately. Wins with at most one piece lost grant 100 extra points.
 Купеческая грамота	Trader''s Charter
 Пешечная охота	Pawn Hunt
-За каждую взятую вражескую пешку получай +55 очков.	Gain 55 extra points for each enemy pawn captured.
+За каждую взятую вражескую пешку получайте +55 очков.	Gain 55 extra points for each enemy pawn captured.
 Башенный щит	Tower Guard
-В начале каждого боя к тебе присоединяется ладья, если в строю есть место.	A rook joins you at the start of each fight if there is room.
+В начале каждого боя к вам присоединяется ладья, если в строю есть место.	A rook joins you at the start of each fight if there is room.
 Ложный приказ	False Orders
-Перед обычным боем убери одну самую слабую фигуру врага. Король остаётся на доске.	Remove the weakest enemy piece before each regular fight. The king stays.
+Перед обычным боем уберите одну самую слабую фигуру врага. Король остаётся на доске.	Remove the weakest enemy piece before each regular fight. The king stays.
 Охота на корону	Crown Hunt
 Каждая победа над боссом даёт +12 монет и +350 очков.	Defeating a boss grants 12 extra coins and 350 extra points.
 Форсированный марш	Forced March
 +4 к лимиту ходов. Победа за 12 ходов или быстрее даёт +5 монет.	Gain 4 extra moves. Win within 12 moves to earn 5 extra coins.
 Сундук казначея	Treasurer''s Chest
-Сразу получи 25 монет. Каждая победа приносит ещё +2 монеты.	Gain 25 coins now and 2 extra coins per victory.
+Сразу получите 25 монет. Каждая победа приносит ещё +2 монеты.	Gain 25 coins now and 2 extra coins per victory.
 Картограф мата	Mate Cartographer
 Победа близко к идеалу приносит ещё +400 очков и 5 монет.	A near-ideal victory grants 400 extra points and 5 coins.
 Вызов дуэлянта	Duelist''s Challenge
 К врагу могут прибыть конь и пешка. Каждая победа приносит +9 монет.	The enemy can gain a knight and a pawn. Each victory grants 9 extra coins.
 Второй рубеж	Second Line
-Сразу восстанови одну жизнь. За потерю фигуры возвращается до 35 очков штрафа.	Restore one life now. Recover up to 35 penalty points per piece lost.
+Сразу восстановите одну жизнь. За потерю фигуры возвращается до 35 очков штрафа.	Restore one life now. Recover up to 35 penalty points per piece lost.
 Двойной караул	Double Guard
-В начале каждого боя к тебе присоединяются конь и слон, если в строю есть место.	A knight and a bishop join you at the start of each fight if there is room.
+В начале каждого боя к вам присоединяются конь и слон, если в строю есть место.	A knight and a bishop join you at the start of each fight if there is room.
 Запретный прилавок	Hidden Counter
 Темп атаки	Attack Tempo
 Каждое взятие приносит +45 очков. Третье взятие приносит ещё +175.	Gain 45 points per capture and another 175 for the third capture.
@@ -756,18 +756,18 @@ CHESSBOUND	CHESSBOUND
 На последней минуте	At the Last Minute
 Лимит меньше на три хода. При победе каждый неиспользованный ход даёт ещё +35 очков.	Lose 3 moves from the limit. On victory, gain 35 extra points per unused move.
 Королевская милость	Royal Favor
-Сразу восстанови до двух жизней. Каждая победа без потерь даёт +300 очков и 6 монет.	Restore up to two lives. Each win without losing a piece grants 300 points and 6 coins.
+Сразу восстановите до двух жизней. Каждая победа без потерь даёт +300 очков и 6 монет.	Restore up to two lives. Each win without losing a piece grants 300 points and 6 coins.
 Знамя ферзя	Queen''s Banner
-В начале каждого боя к тебе присоединяется ферзь, если в строю есть место. Победа даёт +200 очков.	A queen joins you at the start of each fight if there is room. Each victory grants 200 points.
+В начале каждого боя к вам присоединяется ферзь, если в строю есть место. Победа даёт +200 очков.	A queen joins you at the start of each fight if there is room. Each victory grants 200 points.
 Золотая биржа	Golden Exchange
 Позолоченная война	Gilded War
-К врагу могут прибыть ферзь и ладья. При победе получи +20 монет и +500 очков.	The enemy can gain a queen and a rook. Each victory grants 20 coins and 500 points.
+К врагу могут прибыть ферзь и ладья. При победе получите +20 монет и +500 очков.	The enemy can gain a queen and a rook. Each victory grants 20 coins and 500 points.
 Последний отсчёт	Final Countdown
 +6 к лимиту ходов. Победа близко к идеалу даёт ещё +650 очков и 8 монет.	Gain 6 extra moves. A near-ideal victory grants another 650 points and 8 coins.
 Раскол короны	Shattered Crown
 В каждом бою враг теряет до двух самых сильных фигур. Король остаётся на доске.	Remove up to two of the strongest enemy pieces in each fight. The king stays.
 Стратегическое усиление	Strategic Augment
-Бой {0} · выбери одно из трёх	Fight {0} · choose one of three
+Бой {0} · выберите одно из трёх	Fight {0} · choose one of three
 Не удалось сохранить выбор. Попробуй ещё раз.	Could not save your choice. Try again.
 Выбрано перед боем {0}	Chosen before fight {0}
 Стратегии забега	Run Strategies
@@ -792,7 +792,7 @@ CHESSBOUND	CHESSBOUND
 Военный сбор	War Levy
 Победа приносит на 4 монеты меньше. Выплата не опускается ниже нуля.	A victory pays 4 fewer coins, to a minimum of zero.
 Последняя жизнь	Last Life
-Забег начинается с одной жизнью. Это твой максимум на весь забег.	Start with one life. This is your maximum for the entire run.
+Забег начинается с одной жизнью. Это ваш максимум на весь забег.	Start with one life. This is your maximum for the entire run.
 Запас ходов	Extra Time
 Лимит ходов в каждом бою увеличивается на 6.	Gain 6 extra moves in every fight.
 Пешка в резерве	Reserve Pawn
@@ -802,7 +802,7 @@ CHESSBOUND	CHESSBOUND
 Ладья в резерве	Reserve Rook
 В начале каждого боя к белым присоединяется ладья, если в строю есть место.	A rook joins White at the start of each fight if there is room.
 Стартовый пай	Starting Grant
-В начале забега получи 15 монет.	Start the run with 15 extra coins.
+В начале забега получите 15 монет.	Start the run with 15 extra coins.
 Премия за победу	Victory Pay
 Каждая победа приносит на 4 монеты больше.	Earn 4 extra coins per victory.
 Каждое взятие белых даёт ещё 30 базовых очков.	Each white capture grants 30 extra base points.
@@ -819,7 +819,7 @@ CHESSBOUND	CHESSBOUND
 На доске две утки. За один ход можно переставить любую из них.	Two ducks are on the board. Choose either one to move after your turn.
 Правила ×{0:0.###}	Rules ×{0:0.###}
 Доступно со сложности «Сложный».	Available on Hard and above.
-Твоя сторона	Your side
+Ваша сторона	Your side
 Сторона противника	Opponent's side
 До {0} фигур в первом бою	Up to {0} pieces in the first fight
 До {0} фигур в первом бою · Жизни: {1}	Up to {0} pieces in the first fight · Lives: {1}
@@ -831,26 +831,26 @@ CHESSBOUND	CHESSBOUND
 Все стратегии забега	All run strategies
 ход утки	duck move
 Оставить уток	Leave ducks in place
-Выбери утку на доске.	Choose a duck on the board.
-Выбери свободную клетку для утки.	Choose an empty square for the duck.
+Выберите утку на доске.	Choose a duck on the board.
+Выберите свободную клетку для утки.	Choose an empty square for the duck.
 Скрытая фигура	Hidden piece
 Настоящий тип скрыт маскировкой.	Masquerade conceals this piece's real type.
 Лимит ходов в каждом бою уменьшается на 20. Остаётся не меньше одного хода.	Each fight's move limit is reduced by 20, to a minimum of one move.
-У каждого босса два короля. Короля-двойника можно взять как обычную фигуру. Для победы поставь мат маршалу.	Each boss has two kings. The decoy king can be captured like a regular piece. Checkmate the Marshal to win.
-На доске появляются две неподвижные нейтральные пешки. Взял ты — получаешь очки. Взял соперник — теряешь очки. За оставшиеся пешки очков нет.	Two stationary neutral pawns appear. You gain points if you capture one and lose points if your opponent captures one. Uncaptured neutral pawns award no points.
+У каждого босса два короля. Короля-двойника можно взять как обычную фигуру. Для победы поставьте мат маршалу.	Each boss has two kings. The decoy king can be captured like a regular piece. Checkmate the Marshal to win.
+На доске появляются две неподвижные нейтральные пешки. За взятую пешку вы получаете очки. Если её берёт соперник, вы теряете очки. За оставшиеся пешки очков нет.	Two stationary neutral pawns appear. You gain points if you capture one and lose points if your opponent captures one. Uncaptured neutral pawns award no points.
 Лимит ходов в каждом бою увеличивается на 10.	Gain 10 extra moves in every fight.
-До конца забега в начале каждого боя к тебе присоединяется пешка.	A pawn joins you at the beginning of every fight for the rest of the run.
+До конца забега в начале каждого боя к вам присоединяется пешка.	A pawn joins you at the beginning of every fight for the rest of the run.
 Конь в резерве	Reserve Knight
-До конца забега в начале каждого боя к тебе присоединяется конь.	A knight joins you at the beginning of every fight for the rest of the run.
-До конца забега в начале каждого боя к тебе присоединяется ладья.	A rook joins you at the beginning of every fight for the rest of the run.
+До конца забега в начале каждого боя к вам присоединяется конь.	A knight joins you at the beginning of every fight for the rest of the run.
+До конца забега в начале каждого боя к вам присоединяется ладья.	A rook joins you at the beginning of every fight for the rest of the run.
 В лавке доступны товары на одну редкость выше. Редкие, эпические и легендарные товары появляются чаще.	The shop can offer items one rarity higher. Rare, Epic and Legendary items appear more often.
 В лавке доступны все редкости. Эпические и легендарные товары появляются чаще. Шанс легендарных растёт сильнее.	Unlock all shop rarities. Epic and Legendary items appear more often, with a larger increase for Legendary items.
-Сразу получи 18 монет. В лавке доступны все редкости, а легендарные товары появляются намного чаще.	Gain 18 coins immediately. Unlock all shop rarities and greatly increase the chance of Legendary items.
+Сразу получите 18 монет. В лавке доступны все редкости, а легендарные товары появляются намного чаще.	Gain 18 coins immediately. Unlock all shop rarities and greatly increase the chance of Legendary items.
 Король-двойник	Decoy King
 Этого короля можно взять. Мат нужно поставить маршалу.	This king can be captured. Checkmate the Marshal to win.
-Выбери подсвеченную клетку для утки.	Choose a highlighted square for the duck.
+Выберите подсвеченную клетку для утки.	Choose a highlighted square for the duck.
 В тумане клетка проверяется при выборе.	In the fog, a square is checked when you choose it.
-Чтобы открыть «{0}», победи Чёрного маршала №{1} на сложности «{2}» в бою {3}.	To unlock {0}, defeat Black Marshal #{1} on {2} in fight {3}.
+Чтобы открыть «{0}», победите Чёрного маршала №{1} на сложности «{2}» в бою {3}.	To unlock {0}, defeat Black Marshal #{1} on {2} in fight {3}.
 Цена в магазине ×{0} · Редкость до: {1}	Shop price ×{0} · Rarity up to: {1}
 После победы над боссом чёрные получают фигуру до конца забега.	Defeating a boss gives Black an extra piece for the rest of the run.
 Осмотр доски	Board inspection
@@ -867,7 +867,7 @@ CHESSBOUND	CHESSBOUND
 Нейтральная фигура	Neutral piece
 Препятствие	Obstacle
 Перекрывает линии и не берёт фигуры. После хода можно переставить одну утку на свободную клетку, сохранив короля в безопасности.	Blocks lines and cannot capture. After your move, you may relocate one duck to an empty square as long as your king stays safe.
-Не ходит. Твоё взятие даёт очки. Взятие соперника отнимает их.	Cannot move. Your capture earns points. An opponent's capture costs points.
+Не ходит. Ваше взятие даёт очки. Взятие соперника отнимает их.	Cannot move. Your capture earns points. An opponent's capture costs points.
 Занимает клетку и перекрывает линии. Камень нельзя передвинуть или взять.	Occupies a square and blocks lines. It cannot be moved or captured.
 Стратегические усиления	Strategic Augments
 Пустая ячейка стратегии · бой {0}	Empty strategy slot · fight {0}
@@ -900,17 +900,17 @@ CHESSBOUND	CHESSBOUND
 Открытия	Unlocks
 Кузнец	Blacksmith
 Варианты улучшения	Upgrade options
-Выбери свою фигуру внизу, чтобы посмотреть варианты.	Choose one of your pieces below to preview its options.
-Твои фигуры	Your pieces
+Выберите свою фигуру внизу, чтобы посмотреть варианты.	Choose one of your pieces below to preview its options.
+Ваши фигуры	Your pieces
 К бою	To battle
 В закалочную	Visit the tempering room
 , закалочная.	, tempering room.
 Это улучшение пока недоступно.	This upgrade is not available yet.
 Улучшить до фигуры «{0}»	Upgrade to {0}
-Выбери вариант улучшения.	Choose an upgrade to preview.
+Выберите вариант улучшения.	Choose an upgrade to preview.
 Для этой фигуры пока нет вариантов улучшения.	This piece has no upgrade options yet.
-Открой сложность «{0}».	Unlock {0} difficulty.
-Сначала открой «{0}».	Unlock {0} first.
+Откройте сложность «{0}».	Unlock {0} difficulty.
+Сначала откройте «{0}».	Unlock {0} first.
 Открыто для новых забегов.	Unlocked for new runs.
 Перед каждым шестым боем кузнец улучшает один тип фигур за шашки. Здесь же можно открыть ферзя.	The smith trains one piece type for checkers before every sixth fight. The queen unlocks here, too.
 Осторожный дебют	Careful opening
@@ -927,20 +927,20 @@ CHESSBOUND	CHESSBOUND
 До {0} клеток по свободной линии.	Up to {0} squares along a clear line.
 Обучение доступно в новых забегах.	Training is available in new runs.
 Эта фигура сохраняет стандартные ходы.	This piece keeps its standard moves.
-Открой ферзя, чтобы он присоединился к строю.	Unlock the queen to add her to your army.
+Откройте ферзя, чтобы он присоединился к строю.	Unlock the queen to add her to your army.
 Открыть ферзя	Unlock queen
 Улучшение готово к бою.	The upgrade is ready for battle.
 Одна покупка за визит. Уровни сохраняются в профиле.	One purchase per visit. Training levels are saved to your profile.
 Вся линия	Full range
 4 клетки	4 squares
 6 клеток	6 squares
-Если в строю есть место, к тебе присоединяется ферзь. До его открытия в закалочной приходит ладья. Победа даёт +200 очков.	A queen joins your army if there is room. A rook arrives until the queen is unlocked. Winning grants 200 points.
+Если в строю есть место, к вам присоединяется ферзь. До его открытия в закалочной приходит ладья. Победа даёт +200 очков.	A queen joins your army if there is room. A rook arrives until the queen is unlocked. Winning grants 200 points.
 Открытие действует с начала нового забега. Уровни фигур сохраняются в профиле.\nЗа один визит можно купить один уровень за шашки.	The forge opens in new runs. Piece levels are saved to your profile.\nYou can buy one level with tokens per visit.
 Покупки действуют с начала нового забега.	Purchases take effect at the start of a new run.
 За победу над первым боссом дают 1 шашку, над вторым — 2, и так далее.	Defeating the first boss earns 1 token, the second earns 2, and so on.
 Уровни фигур	Piece levels
 До {0} клеток	Up to {0} squares
-Стратегии открыты в профиле. Начни новый забег.	Strategies are unlocked in your profile. Start a new run to use them.
+Стратегии открыты в профиле. Начните новый забег.	Strategies are unlocked in your profile. Start a new run to use them.
 Стратегии откроются после трёх покупок улучшений в Шашечной.	Buy three upgrades in the Token Shop to unlock strategies.
 Следующий выбор стратегии перед боем {0}.	Next strategy choice before battle {0}.
 Все доступные этапы выбора стратегии пройдены.	All available strategy choices have been made.
@@ -955,8 +955,8 @@ CHESSBOUND	CHESSBOUND
 Все редкости	All rarities
 {0} · бой {1}	{0} · battle {1}
 Цель: {0} ходов	Target: {0} moves
-Выбери утку	Select a duck
-Выбери клетку	Select a square
+Выберите утку	Select a duck
+Выберите клетку	Select a square
 Базовые очки рогалика	Base roguelike points
 Штрафы, усиления и множитель забега меняют итоговый счёт.	Penalties, upgrades, and the run multiplier affect the final score.
 Пока нет доступных игр. Создай лобби или подключись по IP.	No games found yet. Create a lobby or connect by IP.
@@ -1152,7 +1152,7 @@ CHESSBOUND	CHESSBOUND
 Нажмите на торговца, чтобы поговорить	Click the merchant to talk
 Золото звенит громко. Конь заходит тихо.	Gold jingles loudly. Knights sneak up quietly.
 Присмотрись к пешкам. У каждой свои планы на корону.	Watch the pawns. Every one has plans for the crown.
-Нашёл что-то ценное? Закрепи карту перед обновлением.	Found a treasure? Pin the card before refreshing.
+Нашёл что-то ценное? Закрепите карту перед обновлением.	Found a treasure? Pin the card before refreshing.
 Кузнец берёт плату за ферзя. А за разговор с ним пока не берёт.	The smith charges for a queen. Talking to him is still free.
 За каждого побеждённого босса +1 закалка. Доступны: {0}.	+1 tempered piece per defeated boss. Eligible: {0}.
 Забег	Run
@@ -1217,21 +1217,21 @@ CHESSBOUND	CHESSBOUND
 Король всегда выходит на поле	The king always joins the battle
 Лавка · 0/2	Shop · 0/2
 Лавка · 10 монет · {0}/2	Shop · 10 coins · {0}/2
-Победи босса, чтобы вернуть два визита.	Beat a boss to restore both visits.
+Победите босса, чтобы вернуть два визита.	Beat a boss to restore both visits.
 Для входа нужно 10 монет.	You need 10 coins to enter.
 Вход стоит 10 монет. После победы над боссом снова доступны два визита.	Entry costs 10 coins. Defeat a boss to restore both visits.
 Не удалось сохранить вход в лавку.	Could not save your shop visit.
 Можно продолжить бесплатно или зайти в лавку за 10 монет. После победы над боссом снова доступны два визита.	Continue for free or enter the shop for 10 coins. Beat a boss to restore both visits.
 Король и 4 фигуры из рулетки	King + 4 pieces from the reels
 После победы над боссом закалочная доступна всем. Улучшение даёт ещё 5 монет за победу над боссом.	Everyone can use the forge after a boss victory. This upgrade adds 5 coins for each boss defeated.
-При выборе стратегии перед боями 2, 16 и 31 получи ещё 2 монеты.	Gain 2 extra coins when choosing a strategy before battles 2, 16 and 31.
+При выборе стратегии перед боями 2, 16 и 31 получите ещё 2 монеты.	Gain 2 extra coins when choosing a strategy before battles 2, 16 and 31.
 Со второго боя к белым присоединяется пешка.	A pawn joins White from the second battle onward.
-Со второго боя к тебе присоединяется пешка.	A pawn joins you from the second battle onward.
-Со второго боя к тебе присоединяется конь.	A knight joins you from the second battle onward.
-Со второго боя к тебе присоединяется ладья.	A rook joins you from the second battle onward.
+Со второго боя к вам присоединяется пешка.	A pawn joins you from the second battle onward.
+Со второго боя к вам присоединяется конь.	A knight joins you from the second battle onward.
+Со второго боя к вам присоединяется ладья.	A rook joins you from the second battle onward.
 Маршрут	Route
 Рулетка выбирает четырёх спутников короля на весь забег. Подкрепления приходят со второго боя.	The reels pick four pieces to join the king for this run. Reinforcements arrive from battle two.
-Перед боями 2, 16 и 31 выбери одну из трёх карт. Она действует до конца забега.	Before battles 2, 16 and 31, choose one of three cards. It lasts for the rest of the run.
+Перед боями 2, 16 и 31 выберите одну из трёх карт. Она действует до конца забега.	Before battles 2, 16 and 31, choose one of three cards. It lasts for the rest of the run.
 После боя вход стоит 10 монет. Доступно два визита. Победа над боссом восстанавливает оба.	After a battle, pay 10 coins to enter. You have two visits. Defeat a boss to restore both.
 После победы над боссом можно бесплатно закалить фигуру. Если выбрана лавка, закалочная откроется после покупок.	After a boss victory, temper a piece for free. If you enter the shop, the forge opens after checkout.
 Стратегии · 2, 16, 31	Strategies · 2, 16, 31
@@ -1269,7 +1269,7 @@ CHESSBOUND	CHESSBOUND
 Колода пуста	Empty deck
 После успеха · {0}/{1}	If successful · {0}/{1}
 Вес фигуры · {0}	Piece weight · {0}
-Твоя колода	Your deck
+Ваша колода	Your deck
 Новых бойцов можно нанять в лавке.	Hire more pieces in the shop.
 Цифра на карте показывает вес фигуры.	The number on each card shows its weight.
 Лимит отряда · 10–15	Army limit · 10–15
@@ -1277,7 +1277,7 @@ CHESSBOUND	CHESSBOUND
 Совет короны · 5, 15, 25…	Crown Council · 5, 15, 25…
 Бесплатное повышение с шансом 25% раз за визит. Удаление за 15 монет. Лимит до 15.	One free 25% promotion attempt per visit. Remove a piece for 15 coins. Raise your army limit to 15.
 Босс · 10, 20, 30…	Boss · 10, 20, 30…
-После победы открывается закалочная. Если зайдёшь в лавку, закалочная откроется после покупок.	Defeat a boss to visit the forge. If you enter the shop, the forge opens after checkout.
+После победы открывается закалочная. Если зайдёте в лавку, закалочная откроется после покупок.	Defeat a boss to visit the forge. If you enter the shop, the forge opens after checkout.
 Совет на 5, 15, 25… Босс на 10, 20, 30…	Council on 5, 15, 25… Boss on 10, 20, 30…
 Босс	Boss
 Вторая закалка	Second temper
@@ -1308,14 +1308,14 @@ CHESSBOUND	CHESSBOUND
 Вольная грамота	Free Passage
 Второй шанс	Second Chance
 Вход в лавку стоит 5 монет вместо 10.	Pay 5 coins to enter the shop instead of 10.
-Выбирай стратегию перед боями 2, 16 и 31. Каждая даёт ещё 2 монеты.	Choose a strategy before battles 2, 16 and 31. Each choice grants 2 extra coins.
+Выбирайте стратегию перед боями 2, 16 и 31. Каждая даёт ещё 2 монеты.	Choose a strategy before battles 2, 16 and 31. Each choice grants 2 extra coins.
 Караван	Caravan
 Королевский зов	Royal Call
 Королевский отбор	Royal Selection
 Между победами над боссами можно посетить лавку дважды вместо одного раза.	Visit the shop twice between boss victories instead of once.
 Новобранцы	Recruits
 Новый товар	Fresh Stock
-Открывает три пути короля. Выбери путь во вкладке «Героизм».	Unlock three royal paths. Choose one in the Heroism tab.
+Открывает три пути короля. Выберите путь во вкладке «Героизм».	Unlock three royal paths. Choose one in the Heroism tab.
 Первое обновление товаров при каждом визите в лавку бесплатно.	The first stock refresh on each shop visit is free.
 После победы над боссом можно закалять фигуры и нанимать ферзей.	Temper pieces and hire queens after a boss victory.
 При каждом сборе отряда шанс получить ферзя составляет 15%.	Each squad roll has a 15% chance to include a queen.
@@ -1330,7 +1330,7 @@ CHESSBOUND	CHESSBOUND
 Пешка 1   ·   Конь 2   ·   Слон 3   ·   Ладья 4   ·   Ферзь 6   ·   Цитадель 7	Pawn 1   ·   Knight 2   ·   Bishop 3   ·   Rook 4   ·   Queen 6   ·   Citadel 7
 Сменить отряд · {0}	Reroll squad · {0}
 Шанс получить ферзя · 15%	Queen chance · 15%
-Открой обычные стратегии в Шашечной.	Unlock common strategies in the Checkers Room.
+Откройте обычные стратегии в Шашечной.	Unlock common strategies in the Checkers Room.
 К предыдущему узлу	Previous node
 Перейти в раздел	Open section
 Вверх	Up
@@ -1346,18 +1346,18 @@ CHESSBOUND	CHESSBOUND
 Отменить	Cancel
 Лимит отряда	Squad capacity
 Один визит за 10 монет. Победа над боссом возвращает визиты. В Шашечной можно открыть ещё два.	One visit for 10 coins. Boss wins restore visits. Unlock two more in the Checkers Room.
-Открой закалочную в Шашечной. После победы над боссом кузнец ждёт тебя за лавкой.	Unlock the forge in the Checkers Room. After a boss win, visit it after the shop.
-Открой стратегии в Шашечной. Выбор из трёх карт перед боями 2, 16 и 31 действует весь забег.	Unlock strategies in the Checkers Room. Pick one of three cards before battles 2, 16 and 31 for the rest of the run.
+Откройте закалочную в Шашечной. После победы над боссом кузнец ждёт вас за лавкой.	Unlock the forge in the Checkers Room. After a boss win, visit it after the shop.
+Откройте стратегии в Шашечной. Выбор из трёх карт перед боями 2, 16 и 31 действует весь забег.	Unlock strategies in the Checkers Room. Pick one of three cards before battles 2, 16 and 31 for the rest of the run.
 Пешка 1, конь 2, слон 3, ладья 4, ферзь 6. Закалка +1, кроме ферзя. Цитадель весит 7.	Pawn 1, knight 2, bishop 3, rook 4, queen 6. Tempering adds 1 except for queens. Citadel costs 7.
 По одной бесплатной попытке повысить ранг (25%) и понизить (90%). Удаление стоит 15 монет.	One free promotion (25%) and demotion (90%) attempt each. Dismissal costs 15 coins.
 Лавка · {0} монет · {1}/{2}	Shop · {0} coins · {1}/{2}
-Победи босса, чтобы восстановить визиты.	Defeat a boss to restore visits.
+Победите босса, чтобы восстановить визиты.	Defeat a boss to restore visits.
 Король + 4 фигуры · лимит {0}	King + 4 pieces · capacity {0}
 Ярус {0} из {1}	Tier {0} of {1}
 Откройте весь ярус, чтобы перейти к следующему.	Unlock the entire tier to reach the next one.
 К доступному узлу	Go to next upgrade
 \s(вклад +{0})	\s(savings +{0})
-Выбери одного из четырёх королей и развивай его способности во вкладке «Героизм».	Choose one of four kings and upgrade his abilities in the Heroism tab.
+Выберите одного из четырёх королей и развивайте его способности во вкладке «Героизм».	Choose one of four kings and upgrade his abilities in the Heroism tab.
 Сменить короля	Change king
 Сменить короля?	Change king?
 Вы сможете выбрать другого короля.	You can then choose a different king.
@@ -1424,16 +1424,16 @@ CHESSBOUND	CHESSBOUND
 В отряде теперь есть ещё одна фигура · {0}	New recruit · {0}
 Позиция сохранена.	Position saved.
 Нанять в отряд	Recruit a piece
-Выбери «Набор», чтобы нанять фигуры.	Open Recruitment to hire pieces.
+Выберите «Набор», чтобы нанять фигуры.	Open Recruitment to hire pieces.
 На картах указана цена в монетах.	Cards show the price in coins.
 После найма · {0}/{1}	After hiring · {0}/{1}
 Свой строй	Custom formation
 Первые четыре ряда · пешки со второго	First four ranks · pawns from rank two
 Перенос и обмен местами бесплатны	Move and swap pieces for free
 Звезда отмечает закреплённую позицию	A star marks a pinned square
-Выбери подсвеченную клетку для переноса или обмена.	Choose a highlighted square to move or swap.
+Выберите подсвеченную клетку для переноса или обмена.	Choose a highlighted square to move or swap.
 Строй недоступен в этом бою. Позиции сохранены.	Formation unavailable this battle. Pins retained.
-Перетащи фигуру или выбери её и укажи клетку.	Drag a piece or select it and then a square.
+Перетащите фигуру или выберите её, затем укажите клетку.	Drag a piece or select it and then a square.
 Товары ×{0}	Goods ×{0}
 Гвардия чёрных · +1 {0}	Black guard · +1 {0}
 Потеря фигуры · ещё −25 очков	Piece lost · extra −25 points
@@ -1451,7 +1451,7 @@ CHESSBOUND	CHESSBOUND
 Испытания	Trials
 Коллекции	Collections
 Попробуй · {0}	Try · {0}
-Нанимай бойцов, меняй ранг и расставляй фигуры. Закрепи строй для следующих боёв.	Hire pieces, change ranks and move pieces. Pin a formation for future battles.
+Нанимайте бойцов, меняйте ранг и расставляйте фигуры. Закрепите строй для следующих боёв.	Hire pieces, change ranks and move pieces. Pin a formation for future battles.
 Победите первого босса забега.	Defeat the first boss of a run.
 Сыграйте ход с тремя резервными модификаторами и пешкой, конём и ладьёй в стартовом строю.	Make a move with all three reserve modifiers and a pawn, knight and rook in your starting ranks.
 Выиграйте бой с модификатором «Последняя жизнь».	Win a battle with the Last Life modifier.
@@ -1571,11 +1571,11 @@ CHESSBOUND	CHESSBOUND
 Почтовый тракт	Pony Express
 Два коня в начале боя. За каждое взятие конём +80 очков и +1 ход.	Start with two knights. Each knight capture grants 80 points and one move.
 Медный строй	Copper Line
-Три пешки. Начни с 3 дополнительными ходами. Взятия пешкой приносят по 2 монеты.	Three pawns. Start with 3 extra moves and earn 2 coins per pawn capture.
+Три пешки. Начните с 3 дополнительными ходами. Взятия пешкой приносят по 2 монеты.	Three pawns. Start with 3 extra moves and earn 2 coins per pawn capture.
 Витраж	Stained Glass
 Два слона. За первый шах слоном +180 очков и 5 монет.	Two bishops. Your first bishop check earns 180 points and 5 coins.
 Мост на цепях	Chain Bridge
-Две ладьи. Начни с 4 дополнительными ходами. За взятие ладьёй +90 очков.	Two rooks. Start with 4 extra moves. Each rook capture scores 90 points.
+Две ладьи. Начните с 4 дополнительными ходами. За взятие ладьёй +90 очков.	Two rooks. Start with 4 extra moves. Each rook capture scores 90 points.
 Пустой трон	Vacant Throne
 Без ферзя. За победу +3 монеты и +100 очков.	No queen. Win for 3 bonus coins and 100 points.
 Звон наковален	Anvil Chorus
@@ -1583,7 +1583,7 @@ CHESSBOUND	CHESSBOUND
 Золотая миля	Golden Mile
 Пешка дошла до превращения. За каждое превращение +4 хода и +250 очков.	Promote a pawn. Each promotion grants 4 moves and 250 points.
 Эстафета	Relay
-Бери фигурами хотя бы двух видов. За каждый вид +65 очков и +1 монета.	Capture with two different piece types. Each type earns 65 points and 1 coin.
+Берите фигурами хотя бы двух видов. За каждый вид +65 очков и +1 монета.	Capture with two different piece types. Each type earns 65 points and 1 coin.
 Личный указ	Royal Decree
 Король взял фигуру. За каждое такое взятие +2 хода и +3 монеты.	Capture with the king. Each such capture grants 2 moves and 3 coins.
 Белая перчатка	White Glove
@@ -1600,11 +1600,11 @@ CHESSBOUND	CHESSBOUND
 Полный герб	Full Crest
 Все пять видов бойцов помимо короля. +5 ходов, за победу +10 монет и +300 очков.	Field all five non-king piece types. Gain 5 moves and win for 10 coins and 300 points.
 Тихий такт	Quiet Beat
-Сначала сделай бесплатный ход без взятия и шаха. Затем ходи как обычно.	Make a free move without capturing or giving check, then play normally.
+Сначала сделайте бесплатный ход без взятия и шаха. Затем ходи как обычно.	Make a free move without capturing or giving check, then play normally.
 Белый флаг	White Flag
 Следующий ответ чёрных без взятия, если есть такой легальный ход.	Black must reply without capturing if legally possible.
 Щелчок	Snap
-Убери видимую чёрную пешку без награды. Цель видна в сумке.	Remove a visible black pawn without scoring. See the target in your bag.
+Уберите видимую чёрную пешку без награды. Цель видна в сумке.	Remove a visible black pawn without scoring. See the target in your bag.
 Путы	Hobble
 Кони противника пропускают следующий ответ, если есть другой ход.	Black knights cannot move on the next reply if an alternative exists.
 Сургуч	Sealing Wax
@@ -1612,17 +1612,17 @@ CHESSBOUND	CHESSBOUND
 Глухой угол	Blind Corner
 Следующий ход чёрных не даёт шах, если это возможно.	Black must avoid giving check on the next reply if possible.
 Кирка	Pickaxe
-Разбей один камень. Цель видна в сумке.	Break one stone. See the target in your bag.
+Разбейте один камень. Цель видна в сумке.	Break one stone. See the target in your bag.
 Холодная вода	Cold Water
-Сними закалку с одной видимой вражеской фигуры до конца боя.	Remove a visible enemy's temper for the rest of the battle.
+Снимите закалку с одной видимой вражеской фигуры до конца боя.	Remove a visible enemy's temper for the rest of the battle.
 Дневной свет	Daylight
-Развей туман и сними маскарад до конца боя.	Lift fog and remove disguises for this battle.
+Развейте туман и снимите маскарад до конца боя.	Lift fog and remove disguises for this battle.
 Песчинка	Sand Grain
 +2 хода к лимиту этого боя.	Add 2 moves to this battle.
 Запасная пружина	Spare Spring
 +5 ходов, если осталось не больше 8 ходов.	Gain 5 moves if you have 8 or fewer remaining.
 Последний караул	Last Watch
-При одной жизни добавь 6 ходов к лимиту.	Gain 6 moves when on your last life.
+Если осталась одна жизнь, добавьте 6 ходов к лимиту.	Gain 6 moves when on your last life.
 Осада	Siege
 В бою с боссом +7 ходов.	Gain 7 moves in a boss fight.
 Горсть меди	Copper Fist
@@ -1638,9 +1638,9 @@ CHESSBOUND	CHESSBOUND
 Зеркало	Mirror
 За каждый шах до конца боя +50 очков, до 250.	Earn 50 points per check from now on, up to 250.
 Печать победы	Victory Seal
-Выиграй за следующие 5 ходов и получи +400 очков и +7 монет.	Win within the next 5 moves for 400 points and 7 coins.
+Выиграйте за следующие 5 ходов и получите +400 очков и +7 монет.	Win within the next 5 moves for 400 points and 7 coins.
 Серебряный грош	Silver Penny
-Если победишь в этом бою, получи ещё 6 монет.	Earn 6 extra coins if you win this battle.
+За победу в этом бою вы получите ещё 6 монет.	Earn 6 extra coins if you win this battle.
 Поминальный звон	Tolling Bell
 За каждого уже потерянного бойца +2 хода, до 6.	Gain 2 moves per ally already lost, up to 6.
 Литейная форма	Casting Mould
@@ -1657,13 +1657,13 @@ CHESSBOUND	CHESSBOUND
 Сыграно за бой	Used this battle
 Условие выполнено	Condition met
 Условие не выполнено	Condition unmet
-Купи кубики в лавке и используй их в свой ход.	Buy dice in the shop and play them on your turn.
+Купите кубики в лавке и используйте их в свой ход.	Buy dice in the shop and play them on your turn.
 Гамбиты продаются в лавке. Подбери их под свой отряд.	Buy gambits that suit your squad in the shop.
 Одно применение · хранится до использования	Single use · keep until played
 Сумка полна	Bag full
 Использовать	Use
 Лимит кубиков исчерпан	Dice limit reached
-Дождись следующего своего хода	Wait for your next turn
+Дождитесь следующего своего хода	Wait for your next turn
 Нет подходящей цели или условия	No valid target or condition unmet
 Цель · {0}	Target · {0}
 Кубик не тратит ход	Using a die costs no moves
@@ -1688,22 +1688,22 @@ CHESSBOUND	CHESSBOUND
 Цены · {0} / {1} / {2}	Prices · {0} / {1} / {2}
 Сумка вмещает 6 разных кубиков. Играй до хода фигурой. Лимит — один кубик за ход и три за бой.	Carry up to 6 different dice. Play before moving a piece. Limit of one die per turn and three per battle.
 Цены указаны за один бой, три боя и весь забег. Условие проверяется в каждом бою. Срок идёт даже без бонуса.	Prices are for one battle, three battles and the whole run. Conditions are checked each battle. The duration ticks down even when inactive.
-Нажми на координаты для смены цели	Click the coordinates to cycle targets
+Нажмите на координаты для смены цели	Click the coordinates to cycle targets
 Условие в бою	Trigger during battle
 Ответный выпад	Riposte
-Ответь взятием сразу после потери. Первые два ответа дают по 2 хода и 120 очков.	Capture immediately after losing a piece. The first two replies each grant 2 moves and 120 points.
+Ответьте взятием сразу после потери. Первые два ответа дают по 2 хода и 120 очков.	Capture immediately after losing a piece. The first two replies each grant 2 moves and 120 points.
 След короля	King's Trail
-Примени способность героя или возьми королём. Один раз за бой +1 ход и +90 очков.	Use a hero ability or capture with your king for +1 move and +90 points once per battle.
+Примените способность героя или возьмите королём. Один раз за бой +1 ход и +90 очков.	Use a hero ability or capture with your king for +1 move and +90 points once per battle.
 Три трофея	Three Trophies
-Возьми фигуры трёх разных видов за бой и получи +2 хода и +160 очков.	Capture three different kinds of pieces in one battle for +2 moves and +160 points.
+Возьмите фигуры трёх разных видов за бой и получите +2 хода и +160 очков.	Capture three different kinds of pieces in one battle for +2 moves and +160 points.
 Костяной ключ	Bone Key
-Победи, сыграв хотя бы один кубик. Награда за бой — ещё 3 монеты и 75 очков.	Win after playing at least one die to earn 3 extra coins and 75 points.
+Победите, сыграв хотя бы один кубик. Награда за бой — ещё 3 монеты и 75 очков.	Win after playing at least one die to earn 3 extra coins and 75 points.
 Барабан	War Drum
 Каждый из следующих трёх шахов в этом бою возвращает 1 ход.	Each of your next three checks this battle restores 1 move.
 Линия огня	Line of Fire
 Каждое из следующих трёх взятий в этом бою даёт +50 очков.	Each of your next three captures this battle grants +50 points.
 Искра	Spark
-Сыграй перед способностью героя. Её применение в этом бою даст +2 хода и +180 очков.	Play before your hero ability. Using it this battle grants +2 moves and +180 points.
+Сыграйте перед способностью героя. Её применение в этом бою даст +2 хода и +180 очков.	Play before your hero ability. Using it this battle grants +2 moves and +180 points.
 Перевязь	Bandage
 После первой потери можно получить +3 хода и +100 очков в этом бою.	After losing a piece, gain +3 moves and +100 points this battle.
 Опробуйте 36 разных стратегий, сделав ход с каждой.	Try 36 different strategies, making a move with each one.
@@ -1724,13 +1724,13 @@ CHESSBOUND	CHESSBOUND
 Если есть место, в обычном бою к чёрным приходит пешка, у босса — король-двойник.	If there is room, Black gains a pawn in normal battles or a decoy king in boss battles.
 У босса двойник	Boss has a decoy
 Дорожная пошлина	Road Toll
-За победу получаешь на 2 монеты меньше.	Earn 2 fewer coins per victory.
+За победу получаете на 2 монеты меньше.	Earn 2 fewer coins per victory.
 −2 монеты за победу	−2 coins per win
 Траурный звон	Death Knell
 Потеря фигуры стоит ещё 20 очков до применения защиты.	Each piece lost costs an extra 20 points before protection.
 −20 за потерю	−20 per loss
 Быстрый натиск	Rapid Assault
-В каждом бою у тебя на 3 хода меньше.	You have 3 fewer moves each battle.
+В каждом бою у вас на 3 хода меньше.	You have 3 fewer moves each battle.
 −3 хода	−3 moves
 Железная броня	Iron Armor
 Взятия приносят на 15 очков меньше, минимум 0.	Captures earn 15 fewer points, down to a minimum of 0.
@@ -1742,17 +1742,17 @@ CHESSBOUND	CHESSBOUND
 Королевский приказ	Royal Decree
 Рунный круг	Rune Circle
 Связной	Courier
-Сразу получи 5 монет. Первый сыгранный кубик в каждом бою даёт +60 очков.	Gain 5 coins immediately. The first die played each battle grants +60 points.
+Сразу получите 5 монет. Первый сыгранный кубик в каждом бою даёт +60 очков.	Gain 5 coins immediately. The first die played each battle grants +60 points.
 Ближняя свита	Inner Circle
-Один раз за бой получи +100 очков за применение способности героя или взятие королём.	Once per battle, gain +100 points for using your hero ability or capturing with your king.
+Один раз за бой получите +100 очков за применение способности героя или взятие королём.	Once per battle, gain +100 points for using your hero ability or capturing with your king.
 Сговор	Pact
 +1 ход в каждом бою. Победа с действующим гамбитом приносит ещё 3 монеты.	+1 move each battle. Earn 3 extra coins for a victory with an active gambit.
 Огни маяка	Beacon Fires
 Три шаха за бой дают +180 очков. Победа над боссом приносит ещё 7 монет.	Give three checks in one battle for +180 points. Defeat a boss for 7 extra coins.
-Один раз за бой получи +{0} очков за применение способности героя или взятие королём.	Once per battle, gain +{0} points for using your hero ability or capturing with your king.
+Один раз за бой получите +{0} очков за применение способности героя или взятие королём.	Once per battle, gain +{0} points for using your hero ability or capturing with your king.
 Если условие выполнено, победа приносит ещё 3 монеты.	Meet the condition and win to earn 3 extra coins.
-За каждый сыгранный в этом бою кубик получи +{0} очков.	Gain +{0} points for each die played this battle.
-Сыграй хотя бы два кубика и победи, чтобы получить 4 монеты.	Play at least two dice and win to earn 4 coins.
+За каждый сыгранный в этом бою кубик получите +{0} очков.	Gain +{0} points for each die played this battle.
+Сыграйте хотя бы два кубика и победите, чтобы получить 4 монеты.	Play at least two dice and win to earn 4 coins.
 Рулетка соперника	Opponent roulette
 Пешка 1   ·   Конь 2   ·   Слон 3   ·   Ладья 4	Pawn 1   ·   Knight 2   ·   Bishop 3   ·   Rook 4
 1 случайное осложнение	1 random challenge
@@ -1772,13 +1772,13 @@ CHESSBOUND	CHESSBOUND
 Базовый состав · {0} фигур	Base army · {0} pieces
 Для «Искры» нужна цель для «Прорыва».	Spark requires a target for Breakthrough.
 Точный выбор	Precise choice
-Нажми на бойца или осложнение при сборе отряда. Четыре замены на весь сбор.	Click a fighter or challenge during the draft. Four individual rerolls per draft.
+Нажмите на бойца или осложнение при сборе отряда. Четыре замены на весь сбор.	Click a fighter or challenge during the draft. Four individual rerolls per draft.
 Тактики	Tactics
 Каждое применение приёма добавляет 5% его базовых очков к следующим применениям в забеге.	Each use adds 5% of the tactic's base score to future uses in this run.
 Знамёна	Banners
 Открывает знамёна на доске и вызов резерва.	Unlock board banners and calling in a reserve.
 Трофеи	Trophies
-Победи босса с половиной отряда и запасом более половины ходов.	Defeat a boss with at least half the army and more than half the moves remaining.
+Победите босса с половиной отряда и запасом более половины ходов.	Defeat a boss with at least half the army and more than half the moves remaining.
 Пятый боец	Fifth fighter
 Ещё одна фигура в стартовом отряде. Вес учитывается в общем лимите.	Draft one extra fighter within your army limit.
 Стойкость I	Endurance I
@@ -1788,9 +1788,9 @@ CHESSBOUND	CHESSBOUND
 Пешка 1   ·   Конь 2   ·   Слон 3   ·   Ладья 4   ·   Ферзь 6	Pawn 1   ·   Knight 2   ·   Bishop 3   ·   Rook 4   ·   Queen 6
 Боссы	Bosses
 Король + 5 фигур · лимит {0}	King + 5 pieces · limit {0}
-Нажми на вражеского короля или любую фигуру врага, если короля нет. После победы откроется запись в разделе «Боссы».	Select the enemy king or, if absent, any enemy piece. Victory adds an entry under Bosses.
-Чтобы открыть «{0}», победи босса №{1} на сложности «{2}» в бою {3}.	To unlock {0}, defeat boss #{1} on {2} in battle {3}.
-Открой «{0}» в Шашечной.	Unlock “{0}” in the Token Shop.
+Нажмите на вражеского короля или любую фигуру врага, если короля нет. После победы откроется запись в разделе «Боссы».	Select the enemy king or, if absent, any enemy piece. Victory adds an entry under Bosses.
+Чтобы открыть «{0}», победите босса №{1} на сложности «{2}» в бою {3}.	To unlock {0}, defeat boss #{1} on {2} in battle {3}.
+Откройте «{0}» в Шашечной.	Unlock “{0}” in the Token Shop.
 Открепить фигуру	Unpin piece
 Закрепить фигуру	Pin piece
 Закрепление снято.	Pin removed.
@@ -1812,7 +1812,7 @@ CHESSBOUND	CHESSBOUND
 Новый товар V	Fresh Stock V
 Новый товар VI	Fresh Stock VI
 Открывает наём бойцов в Совете короны.	Unlocks recruitment in the Crown Council.
-Закрепи позиции до трёх своих фигур в Совете короны.	Pin up to three of your pieces in the Crown Council.
+Закрепите позиции до трёх своих фигур в Совете короны.	Pin up to three of your pieces in the Crown Council.
 Ещё одно бесплатное обновление за визит в лавку.	One more free refresh per shop visit.
 Взятие · +{0} очков	Capture · +{0} points
 Потеря · штраф меньше на {0} очков	Loss · penalty reduced by {0} points
@@ -1857,70 +1857,70 @@ CHESSBOUND	CHESSBOUND
 После босса — 1 из 3 проклятий	Choose 1 of 3 curses after each boss
 Монетка	Coin
 Раз в 3 хода появляется монета. Подберёте её вы — получите 1 монету. Подберёт противник — потеряете 5.	A coin appears every 3 moves. Collect it for 1 gold. Lose 5 if an enemy collects it.
-Подведи коня к третьему ходу. Если его опередит враг, потеряешь 5 монет.	Bring a knight near on move three. Beat the enemy to the coin.
+Подведите коня к третьему ходу. Если его опередит враг, потеряете 5 монет.	Bring a knight near on move three. Beat the enemy to the coin.
 Яростная	Fury
 Завершите ход здесь. Следующее взятие этой фигурой принесёт на 100% больше очков.	Finish a move here for +100% points on this piece’s next capture.
-Заряди ладью перед взятием ферзя. Не отдавай такую цель разъярённому врагу.	Charge a rook before taking a queen. Avoid giving an enraged enemy a valuable target.
+Зарядите ладью перед взятием ферзя. Не отдавайте такую цель разъярённому врагу.	Charge a rook before taking a queen. Avoid giving an enraged enemy a valuable target.
 Укрепление	Fort
 Фигуру, которая завершила ход на этой клетке, нельзя взять в течение следующего хода соперника.	A piece landing here is protected for the next enemy move.
-Прикрой проход пешкой. Защищённого врага обойди или выжди ход.	Block a file with a pawn. Wait a turn before attacking a fortified enemy.
+Прикройте проход пешкой. Защищённого врага обойдите или выждите ход.	Block a file with a pawn. Wait a turn before attacking a fortified enemy.
 Ледышка	Ice
 Фигура скользит ещё на одну клетку в направлении движения, если та свободна.	Slide one extra square in the same direction if it is free.
-Скользни за линию защиты. Враг может так же проскочить мимо твоей пешки.	Glide behind the defence. The enemy can slip past your pawn too.
+Скользните за линию защиты. Враг может так же проскочить мимо вашей пешки.	Glide behind the defence. The enemy can slip past your pawn too.
 Смотровая	Lookout
 Рассеивает туман в радиусе 5 клеток от центра Смотровой.	Occupy this tile to clear fog within five squares.
-Поставь дозорного возле камня. Сбей вражеского дозорного, чтобы вернуть укрытие.	Post a lookout near a boulder. Take the enemy scout to recover cover.
+Поставьте дозорного возле камня. Сбейте вражеского дозорного, чтобы вернуть укрытие.	Post a lookout near a boulder. Take the enemy scout to recover cover.
 Паутина	Web
 Противник, попавший в сеть, пропускает следующий ход этой фигурой. Паутина восстанавливается 3 хода.	An enemy caught here misses its next move. Recharges in three moves.
-Замани ладью в сеть и атакуй с фланга. Враг может разрядить паутину пешкой.	Lure a rook into the web. An enemy pawn can trigger the trap first.
+Заманите ладью в сеть и атакуйте с фланга. Враг может разрядить паутину пешкой.	Lure a rook into the web. An enemy pawn can trigger the trap first.
 Наковальня	Anvil
-Простойте здесь 2 хода и выберите превращение в пешку, коня, ладью или слона. Закалка сохраняется.	Stay for two moves to transform into a pawn, knight, rook or bishop. Tempering carries over.
-Выбери стоящую фигуру и нажми на неё ещё раз. Не дай чужой пешке стать ладьёй.	Select the piece twice to transform it. Stop an enemy pawn becoming a rook.
+Останьтесь здесь на 2 хода, затем выберите, в кого превратить фигуру — в пешку, коня, ладью или слона. Закалка сохраняется.	Stay for two moves to transform into a pawn, knight, rook or bishop. Tempering carries over.
+Выберите стоящую фигуру и нажмите на неё ещё раз. Не дайте чужой пешке стать ладьёй.	Select the piece twice to transform it. Stop an enemy pawn becoming a rook.
 Земля	Earth
 Если за 3 хода никто не займёт клетку, она разрушится. На неё нельзя будет встать или перепрыгнуть через неё.	After three moves without an occupant the ground collapses. Nobody can land here or jump across.
-Оставь проход пустым, чтобы отрезать коня. Враг может занять землю и сбросить отсчёт.	Leave a gap to close it to knights. An enemy can reset the timer by landing.
+Оставьте проход пустым, чтобы отрезать коня. Враг может занять землю и сбросить отсчёт.	Leave a gap to close it to knights. An enemy can reset the timer by landing.
 Портал	Portal
 На доске две пары порталов. Можно перейти на второй портал своей пары, если выход свободен.	Portals come in two colour pairs. You may travel to the matching portal if it is free.
-Войди в портал и выбери переход. Займи выход портала того же цвета, чтобы закрыть его для врага.	Enter and choose travel. Block an enemy exit by taking the matching square.
+Войдите в портал и выберите переход. Займите выход портала того же цвета, чтобы закрыть его для врага.	Enter and choose travel. Block an enemy exit by taking the matching square.
 Конюшня	Stable
 Союзная фигура на Конюшне может один раз сделать ход конём.	A friendly piece on this tile can move as a knight once.
-Перепрыгни пешку ладьёй. Учитывай внезапный шах конём от любой вражеской фигуры.	Vault a pawn with a rook. Watch for unexpected knight checks.
+Перепрыгните пешку ладьёй. Учитывайте внезапный шах конём от любой вражеской фигуры.	Vault a pawn with a rook. Watch for unexpected knight checks.
 Баллиста	Ballista
 Один раз фигура может взять противника ровно в 2 клетках по прямой, оставаясь на месте. По королю стрелять нельзя.	Once, take a target exactly two squares away along a rank or file without moving. Kings are immune.
-Расстреляй ладью через пешку. Уведи фигуру со второй клетки от вражеской баллисты.	Shoot through a pawn. Move away from the second square in the enemy line of fire.
+Расстреляйте ладью через пешку. Уведите фигуру со второй клетки от вражеской баллисты.	Shoot through a pawn. Move away from the second square in the enemy line of fire.
 Кристалл эха	Echo crystal
 Создаёт копию последнего использованного кубика.	Copies the last die you used.
-Используй кубик перед входом и освободи место в сумке. Враг может перекрыть доступ.	Roll a die and keep a slot free before entering. The enemy can block access.
+Используйте кубик перед входом и освободите место в сумке. Враг может перекрыть доступ.	Roll a die and keep a slot free before entering. The enemy can block access.
 Зеркало душ	Soul mirror
 Создаёт на симметричной клетке копию вошедшей фигуры. Копия живёт 2 хода.	Creates a copy on the opposite square for two moves.
-Выведи копию в тыл врага. Займи симметричное поле, чтобы помешать его копии.	Send a copy behind enemy lines. Occupy the opposite square to prevent an enemy copy.
+Выведите копию в тыл врага. Займите симметричное поле, чтобы помешать его копии.	Send a copy behind enemy lines. Occupy the opposite square to prevent an enemy copy.
 Громовой разлом	Thunder rift
 Взятие на разломе оглушает соседних противников. Один ход они не смогут двигаться.	A capture here stuns adjacent enemies for one move.
-Бери пешку возле двух ладей. Против вражеского разлома рассредоточь отряд.	Take a pawn between two rooks. Spread your units out near an enemy rift.
+Берите пешку возле двух ладей. Против вражеского разлома рассредоточьте отряд.	Take a pawn between two rooks. Spread your units out near an enemy rift.
 Алтарь жертвоприношения	Sacrificial altar
 Пожертвуйте своей фигурой и заберите фигуру соперника той же стоимости. Короля выбрать нельзя.	Sacrifice your piece for an equal-value enemy anywhere on the board. Kings are immune.
-Выбери равную цель на всей доске. Враг может обменять слона на твоего коня.	Trade a bishop for a knight. Expect the enemy to do the same.
+Выберите фигуру той же стоимости в любой части доски. Враг может обменять слона на вашего коня.	Trade a bishop for a knight. Expect the enemy to do the same.
 Пески времени	Sands of time
 При гибели фигура вернётся сюда, если клетка свободна. Дальность хода уменьшится вдвое. Пешки не слабеют, а закалённая фигура только теряет закалку.	On death, return here if the tile is free, at half range. Pawns are unaffected and tempered pieces only lose tempering.
-Освободи точку возврата перед боем. Займи чужие пески, чтобы сорвать возвращение.	Leave your return point free. Occupy the enemy’s sands to prevent a return.
+Освободите точку возврата перед боем. Займите чужие пески, чтобы сорвать возвращение.	Leave your return point free. Occupy the enemy’s sands to prevent a return.
 Королевский трон	Royal throne
 Король может взойти на трон при живом ферзе. Пока король на троне и жив хотя бы один союзный ферзь, короля нельзя взять.	A king may enter and remain protected while at least one friendly queen lives.
-Защити своего ферзя. Уничтожь последнего ферзя врага, чтобы вернуть шах.	Defend your queen. Take the enemy’s last queen to restore checks.
+Защитите своего ферзя. Уничтожьте последнего ферзя врага, чтобы вернуть шах.	Defend your queen. Take the enemy’s last queen to restore checks.
 Чёрная дыра	Black hole
 Каждые 4 хода ближайший противник притягивается на одну клетку. В центре дыры фигура уничтожается.	Every four moves the nearest enemy is pulled one square closer. The centre destroys it.
-Подставь врага под притяжение. Он может заслонить путь другой фигурой.	Lure an enemy close. Another piece can block the pull.
+Подставьте врага под притяжение. Он может заслонить путь другой фигурой.	Lure an enemy close. Another piece can block the pull.
 Гнездо феникса	Phoenix nest
 Посетите гнездо, чтобы получить право феникса. После потери трёх фигур самая ценная из них воскреснет здесь.	Visit the nest. After three losses your most valuable lost unit returns here.
-Оставь гнездо свободным после третьей потери. Заблокируй вражеское гнездо пешкой.	Keep your nest free. Block your opponent’s nest with a pawn.
+Оставьте гнездо свободным после третьей потери. Заблокируйте вражеское гнездо пешкой.	Keep your nest free. Block your opponent’s nest with a pawn.
 Клетка судьбы	Fate
-В начале боя выберите один из трёх случайных эффектов плиток. По возможности его сила удваивается.	Choose one of three random effects before battle, doubled where possible.
-Выбери усиленную Монетку ради +2. Перехват противником обойдётся уже в 10 монет.	A doubled coin gives 2 gold. Enemy interception costs 10.
+Зайдите своей фигурой на клетку судьбы и выберите один из трёх эффектов. По возможности его сила удваивается.	Land on the Fate tile with your piece and choose one of three effects, doubled where possible.
+Выберите усиленную Монетку ради +2. Перехват противником обойдётся уже в 10 монет.	A doubled coin gives 2 gold. Enemy interception costs 10.
 Река	River
 Вода перекрывает путь. Через неё прыгает только конь. На воду встать нельзя.	Water blocks movement. Only knights may jump across. No piece can land on water.
 Спрячься от ладьи за водой. Следи за конём на другом берегу.	Shelter from a rook across the water. Watch the knight on the other bank.
 Большой камень	Boulder
 Скрывает восемь соседних клеток туманом. Удар уничтожает камень и атакующую фигуру. Туман исчезает, сквозь обломки можно пройти, но на них нельзя остановиться.	Fog hides adjacent squares. Striking the rock destroys it and your piece. Fog lifts. Pieces can cross the rubble but cannot stop on it.
-Разбей камень пешкой, чтобы открыть линию ладье. На «Сложном» и выше враг тоже жертвует фигурами.	Break the rock with a pawn to open a rook file. From Hard onward the enemy can sacrifice pieces too.
+Разбейте камень пешкой, чтобы открыть линию ладье. На «Сложном» и выше враг тоже жертвует фигурами.	Break the rock with a pawn to open a rook file. From Hard onward the enemy can sacrifice pieces too.
 Клетки	Tiles
 Враг на старте	Initial enemies
 После босса	After a boss
@@ -1930,7 +1930,7 @@ CHESSBOUND	CHESSBOUND
 Сложность открыта	Difficulty unlocked
 Доступна с начала игры	Available from the start
 Как открыть	How to unlock
-Пройди «{0}»	Complete “{0}”
+Пройдите «{0}»	Complete “{0}”
 Пройдено · «{0}»	Cleared · “{0}”
 Доступно с уровня «Завсегдатай».	Available from Regular.
 Обычные	Common
@@ -1939,11 +1939,11 @@ CHESSBOUND	CHESSBOUND
 Эпические	Epic
 Легендарные	Legendary
 Преграды	Terrain
-Выбери действие	Choose an action
+Выберите действие	Choose an action
 Прыжок	Leap
 Жертва	Sacrifice
 Обычный ход	Normal move
-Выбери проклятие	Choose a curse
+Выберите проклятие	Choose a curse
 Клетка судьбы · двойная сила	Fate · double power
 Проклятие	Curse
 Спешка · −5 ходов	Haste · −5 moves
@@ -1958,7 +1958,7 @@ CHESSBOUND	CHESSBOUND
 Сквозь обломки можно пройти, но останавливаться здесь нельзя.	Cross the rubble but do not stop here.
 Земля разрушена. Нельзя пройти или перепрыгнуть.	Collapsed ground blocks movement and jumps.
 Исчерпано	Spent
-Нажми повторно	Select again
+Нажмите повторно	Select again
 Дальность уменьшена вдвое	Range halved
 Фигура	Piece
 Схема ходов	Movement
@@ -1967,8 +1967,57 @@ CHESSBOUND	CHESSBOUND
 Порядок рангов	Rank order
 Король и бойцы · {0}	King and allies · {0}
 Показать ритуал	Preview ritual
-После покупки · {0} шашек	Checkers left after purchase · {0}
+После покупки · {0}	After purchase · {0}
 Влево	Left
 Вправо	Right
 Со старта.	At the start.
 После {0} побед.	After {0} wins.
+Продолжить последнюю игру	Continue last game
+Переименовать	Rename
+Удобство	Comfort
+Клавиши	Keys
+Последний ход	Last move
+Подсказки взятий	Capture hints
+Интерфейс	Interface
+Размер текста	Text size
+Скорость анимаций	Animation speed
+Счётчик FPS	FPS counter
+Лимит FPS	FPS limit
+FPS в фоне	Background FPS
+По умолчанию	Defaults
+Занято	In use
+Режим окна	Display mode
+Перевернуть доску	Flip board
+Особые клетки	Special tiles
+Открывает особые клетки со второй сложности в новых забегах.	Enables special tiles in new runs from difficulty two onward.
+Поиск	Search
+Пауза или назад	Pause or go back
+Перемещение по кнопкам	Navigate buttons
+Подтвердить	Confirm
+ПКМ	RMB
+ЛКМ	LMB
+ПКМ + движение	RMB + drag
+Снять выбор или отметить клетку	Deselect or mark a square
+Нарисовать стрелку	Draw an arrow
+Очистить пометки и выбрать клетку	Clear annotations and select a square
+Навигация по древу	Navigate the upgrade tree
+ЛКМ по фигуре или клетке	Left-click a piece or square
+За каждый оставшийся ход начисляется {0} очков. При сдаче этот бонус сгорает.	Each unused move earns {0} points. Resigning forfeits this bonus.
+Цена входа — {0}. Победа над боссом восстанавливает все визиты.	Entry costs {0}. Defeating a boss restores all visits.
+Остался {0} ход	{0} move left
+Осталось {0} хода	{0} moves left
+Осталось {0} ходов	{0} moves left
+Точка — ход, красная рамка — взятие.	A dot marks a move. A red frame marks a capture.
+Точки показывают доступные ходы без взятия.	Dots mark moves without a capture.
+Красная рамка показывает возможное взятие.	A red frame marks a possible capture.
+Подсказки ходов и взятий отключены.	Move and capture hints are off.
+Размеры и анимация	Scale and animation
+Масштаб интерфейса	Interface scale
+Подсветка последнего хода	Last move highlight
+Частота кадров	Frame rate
+Меньше украшений	Reduce decorations
+Лимит в фоне действует, когда игра не в фокусе. Значок ∞ снимает основной лимит.	The background limit applies when the game loses focus. Select ∞ to remove the main limit.
+ход	move
+хода	moves
+ходов	moves
+При сдаче бонус за оставшиеся ходы сгорает.	Resigning forfeits the bonus for unused moves.
