@@ -1324,7 +1324,7 @@ CHESSBOUND	CHESSBOUND
 При сборе отряда можно бесплатно сменить весь состав один раз.	Reroll your entire starting squad once for free.
 Сбережения	Savings
 Со второго боя на сложности 3+ к отряду присоединяется пешка, если хватает лимита.	From battle 2 on difficulty 3+, gain a pawn if there is room.
-Стартовый лимит отряда растёт с 10 до 15, максимальный — с 15 до 30.	Starting capacity increases from 10 to 15 and the maximum from 15 to 30.
+Стартовый лимит отряда растёт до 15, максимальный — с 15 до 30.	Starting capacity increases to 15 and the maximum from 15 to 30.
 Теперь лавку можно посетить трижды между победами над боссами.	Visit the shop three times between boss victories.
 Торговый путь	Trade Route
 Пешка 1   ·   Конь 2   ·   Слон 3   ·   Ладья 4   ·   Ферзь 6   ·   Цитадель 7	Pawn 1   ·   Knight 2   ·   Bishop 3   ·   Rook 4   ·   Queen 6   ·   Citadel 7
@@ -1596,7 +1596,7 @@ CHESSBOUND	CHESSBOUND
 Косой дождь	Slanting Rain
 В строю слон и конь. Каждое взятие одним из них даёт 80 очков.	Field a bishop and a knight. Each capture by either scores 80 points.
 Чёт и нечёт	Odds and Evens
-Второй сыгранный за бой кубик даёт +3 хода и +120 очков.	The second die of the battle grants 3 moves and 120 points.
+Если в сумке хотя бы два кубика, получите +3 хода и +120 очков.	Carry at least two dice for 3 extra moves and 120 points.
 Полный герб	Full Crest
 Все пять видов бойцов помимо короля. +5 ходов, за победу +10 монет и +300 очков.	Field all five non-king piece types. Gain 5 moves and win for 10 coins and 300 points.
 Тихий такт	Quiet Beat
@@ -1697,7 +1697,7 @@ CHESSBOUND	CHESSBOUND
 Три трофея	Three Trophies
 Возьмите фигуры трёх разных видов за бой и получите +2 хода и +160 очков.	Capture three different kinds of pieces in one battle for +2 moves and +160 points.
 Костяной ключ	Bone Key
-Победите, сыграв хотя бы один кубик. Награда за бой — ещё 3 монеты и 75 очков.	Win after playing at least one die to earn 3 extra coins and 75 points.
+Победите с кубиком в сумке, чтобы получить ещё 3 монеты и 75 очков.	Win with a die in your bag to earn 3 extra coins and 75 points.
 Барабан	War Drum
 Каждый из следующих трёх шахов в этом бою возвращает 1 ход.	Each of your next three checks this battle restores 1 move.
 Линия огня	Line of Fire
@@ -1711,7 +1711,7 @@ CHESSBOUND	CHESSBOUND
 Дальность удара до 3 клеток. Вся армия получает +10 очков за взятие. Первое взятие королём возвращает 2 хода.	Strike range increases to 3 squares. All your pieces gain +10 points per capture. The king's first capture restores 2 moves.
 Каждые 20 монет до награды дают 1 монету в конце боя, максимум 8.	Earn 1 coin for every 20 coins held before battle rewards, up to 8 per battle.
 Резонанс	Resonance
-Первый кубик за бой при наличии гамбитов даёт +75 очков.	If you have a gambit, your first die each battle grants +75 points.
+Если есть и гамбит, и кубик, получите +75 очков за бой.	Gain 75 points per battle if you have both a gambit and a die.
 Чёрный дозор	Black Patrol
 В каждом бою у чёрных дополнительный конь, если есть место.	Black gains an extra knight in every battle if there is room.
 +1 конь	+1 knight
@@ -1742,7 +1742,7 @@ CHESSBOUND	CHESSBOUND
 Королевский приказ	Royal Decree
 Рунный круг	Rune Circle
 Связной	Courier
-Сразу получите 5 монет. Первый сыгранный кубик в каждом бою даёт +60 очков.	Gain 5 coins immediately. The first die played each battle grants +60 points.
+Сразу получите 5 монет. Кубик в сумке даёт +60 очков за бой.	Gain 5 coins immediately. Carry a die for 60 extra points per battle.
 Ближняя свита	Inner Circle
 Один раз за бой получите +100 очков за применение способности героя или взятие королём.	Once per battle, gain +100 points for using your hero ability or capturing with your king.
 Сговор	Pact
@@ -1751,8 +1751,8 @@ CHESSBOUND	CHESSBOUND
 Три шаха за бой дают +180 очков. Победа над боссом приносит ещё 7 монет.	Give three checks in one battle for +180 points. Defeat a boss for 7 extra coins.
 Один раз за бой получите +{0} очков за применение способности героя или взятие королём.	Once per battle, gain +{0} points for using your hero ability or capturing with your king.
 Если условие выполнено, победа приносит ещё 3 монеты.	Meet the condition and win to earn 3 extra coins.
-За каждый сыгранный в этом бою кубик получите +{0} очков.	Gain +{0} points for each die played this battle.
-Сыграйте хотя бы два кубика и победите, чтобы получить 4 монеты.	Play at least two dice and win to earn 4 coins.
+За каждый кубик в сумке получите +{0} очков.	Gain +{0} points per die in your bag.
+Победите с двумя или более кубиками в сумке, чтобы получить 4 монеты.	Win with at least two dice in your bag to earn 4 coins.
 Рулетка соперника	Opponent roulette
 Пешка 1   ·   Конь 2   ·   Слон 3   ·   Ладья 4	Pawn 1   ·   Knight 2   ·   Bishop 3   ·   Rook 4
 1 случайное осложнение	1 random challenge
@@ -1780,7 +1780,7 @@ CHESSBOUND	CHESSBOUND
 Трофеи	Trophies
 Победите босса с половиной отряда и запасом более половины ходов.	Defeat a boss with at least half the army and more than half the moves remaining.
 Пятый боец	Fifth fighter
-Ещё одна фигура в стартовом отряде. Вес учитывается в общем лимите.	Draft one extra fighter within your army limit.
+Добавляет пятого бойца и повышает стартовый лимит до 11.	Add a fifth fighter and raise starting capacity to 11.
 Стойкость I	Endurance I
 Стойкость II	Endurance II
 +1 жизнь в забеге.	+1 life per run.
@@ -1889,8 +1889,8 @@ CHESSBOUND	CHESSBOUND
 Один раз фигура может взять противника ровно в 2 клетках по прямой, оставаясь на месте. По королю стрелять нельзя.	Once, take a target exactly two squares away along a rank or file without moving. Kings are immune.
 Расстреляйте ладью через пешку. Уведите фигуру со второй клетки от вражеской баллисты.	Shoot through a pawn. Move away from the second square in the enemy line of fire.
 Кристалл эха	Echo crystal
-Создаёт копию последнего использованного кубика.	Copies the last die you used.
-Используйте кубик перед входом и освободите место в сумке. Враг может перекрыть доступ.	Roll a die and keep a slot free before entering. The enemy can block access.
+Первый кубик после боя получит удачу. Двойной эффект даёт удачу двум кубикам.	Your first die gains luck after battle. A doubled effect grants luck to two dice.
+Поставьте первым кубик, которому выгодна высокая грань.	Place a die that benefits from high rolls first.
 Зеркало душ	Soul mirror
 Создаёт на симметричной клетке копию вошедшей фигуры. Копия живёт 2 хода.	Creates a copy on the opposite square for two moves.
 Выведите копию в тыл врага. Займите симметричное поле, чтобы помешать его копии.	Send a copy behind enemy lines. Occupy the opposite square to prevent an enemy copy.
